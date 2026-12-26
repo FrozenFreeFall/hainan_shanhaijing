@@ -1,0 +1,2469 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+  <Document id="TbuluKmlVersion2">
+    <name><![CDATA[2026-02-09 海南乐东尖峰岭]]>
+    </name>
+    <description><![CDATA[]]>
+    </description>
+    <snippet><![CDATA[通过“两步路”生成，http://www.2bulu.com]]>
+    </snippet>
+    <author><![CDATA[liuxun_LBL7538910]]>
+    </author>
+    <ExtendedData>
+      <Data name="TrackId">
+        <value>80555525</value>
+      </Data>
+      <Data name="OriginTrackId">
+        <value>80555525</value>
+      </Data>
+      <Data name="TrackTypeId">
+        <value>8</value>
+      </Data>
+      <Data name="SportTypeId">
+        <value>3</value>
+      </Data>
+      <Data name="OperationType">
+        <value>1,7</value>
+      </Data>
+      <Data name="TrackTags">
+        <value>爬山</value>
+      </Data>
+      <Data name="BeginTime">
+        <value>1770624802000</value>
+      </Data>
+      <Data name="EndTime">
+        <value>1770631810000</value>
+      </Data>
+      <Data name="TimeUsed">
+        <value>7008000</value>
+      </Data>
+      <Data name="PauseTime">
+        <value>2736</value>
+      </Data>
+      <Data name="PosStartName">
+        <value>尖峰岭主峰停车场</value>
+      </Data>
+      <Data name="PosEndName">
+        <value>尖峰岭主峰停车场</value>
+      </Data>
+      <Data name="ProductVersion">
+        <value>and_8.1.1</value>
+      </Data>
+      <Data name="StartDistrictId">
+        <value>0</value>
+      </Data>
+      <Data name="EndDistrictId">
+        <value>20792</value>
+      </Data>
+      <Data name="CreaterId">
+        <value>61539966</value>
+      </Data>
+      <Data name="CreaterName">
+        <value>liuxun_LBL7538910</value>
+      </Data>
+      <Data name="CreaterIcon">
+        <value>1408961569</value>
+      </Data>
+      <Data name="OriginCreaterId">
+        <value>61539966</value>
+      </Data>
+      <Data name="OriginCreaterNickname">
+        <value>liuxun_LBL7538910</value>
+      </Data>
+      <Data name="OriginCreaterName">
+        <value>null</value>
+      </Data>
+      <Data name="OriginCreaterIcon">
+        <value>1408961569</value>
+      </Data>
+      <Data name="ThumbnailId">
+        <value>1572547076</value>
+      </Data>
+      <Data name="Privacy">
+        <value>0</value>
+      </Data>
+      <Data name="ContextInfo">
+        <value>region:CN;lan:zh;model:android;system:android37;app:2bulu-V9.2.9</value>
+      </Data>
+      <Data name="Distance">
+        <value>4505.0</value>
+      </Data>
+      <Data name="ElevationGain">
+        <value>621.3800000000003</value>
+      </Data>
+      <Data name="ElevationLoss">
+        <value>610.5700000000004</value>
+      </Data>
+      <Data name="SportAvgSpeed">
+        <value>0.6430878265258811</value>
+      </Data>
+    </ExtendedData>
+    <Style id="TrackStyle_n">
+      <LineStyle>
+        <color>ff1034e8</color>
+        <width>5</width>
+      </LineStyle>
+      <IconStyle>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=BYohR0x5OLAr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="TrackStyle_h">
+      <LineStyle>
+        <color>ff1034e8</color>
+        <width>7</width>
+        <scale>1.1</scale>
+      </LineStyle>
+      <IconStyle>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=BYohR0x5OLAr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <StyleMap id="TrackStyle">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#TrackStyle_n</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#TrackStyle_h</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="LineStringStyle">
+      <LineStyle>
+        <color>ff1034e8</color>
+        <width>6</width>
+      </LineStyle>
+    </Style>
+    <Style id="startPointStyle">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=n%2BVE0NaFmzwndk%2BZ75NU9A%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="endPointStyle">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=0Q3GJ5o%2FHpsr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStylePicture">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=vMzvc3dTBl0r0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStyleSound">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=poL0RfxWHTIr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStyleVideo">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=vMzvc3dTBl0r0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStyleText">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=s2An6%2B3%2BIWUr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Folder id="TbuluHisPointFolder">
+      <name>标注点</name>
+      <Placemark id="startPoint">
+        <name>起点</name>
+        <styleUrl>#startPointStyle</styleUrl>
+        <TimeStamp>
+          <when>2026-02-09T08:13:22Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8768119,18.7104396,948.97 </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="endPoint">
+        <name>终点</name>
+        <styleUrl>#endPointStyle</styleUrl>
+        <TimeStamp>
+          <when>2026-02-09T10:10:08Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8761761,18.7096917,955.14 </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FsfXz%2Bn1agqunlUaInzY%2BnpOI68gcMMy" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T07:56:57Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8763123,18.7097378,954.0 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>0.0</value>
+          </Data>
+          <Data name="Time">
+            <value>1770623817000</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546630</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3791123</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=NeKYdXqNcs0Vx%2BwX11d01MY7jrlfNj%2Fs" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:17:00Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8765571,18.7114032,962.71 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.253243</value>
+          </Data>
+          <Data name="Time">
+            <value>1770625020581</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546709</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1108610</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=NeKYdXqNcs0DPorcofZCHM7Qve8FHC5g" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:28:12Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8753896,18.7142492,1031.09 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.8871586</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770625692634</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546720</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2912510</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=NeKYdXqNcs0Mj%2BLo3uqa9X4Kcz%2B7VMUC" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:28:12Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8753896,18.7142492,1031.09 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.8871586</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770625692634</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546716</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3330137</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R9%2F03ViY%2BAmkIEr1EhxrpKKL" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:28:56Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8754166,18.7144574,1063.11 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.80830365</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770625736585</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546827</value>
+          </Data>
+          <Data name="FileSize">
+            <value>6495327</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R9%2FcNZQccJidmufRqW0e4s19" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:29:58Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8756455,18.7147504,1088.69 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.34782457</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770625798632</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546831</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4931715</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R98oOO1qDqJRCzSOmRvLrJ5q" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:35:36Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8759857,18.71531,1112.16 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.6594902</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626136651</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546841</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4680107</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R99qQegC1wdTeTK0RtZS71D7" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:44:36Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.874609,18.7162505,1200.82 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.8615636</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>8.3612995</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626676635</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546845</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2841139</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R9%2BGkVArXy%2B3bLcvvxm5XE7j" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:45:04Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8745216,18.7163356,1208.39 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.7855589</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>5.8844805</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626704602</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546849</value>
+          </Data>
+          <Data name="FileSize">
+            <value>5718397</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R9%2B9iS7n7bF02uokQnP2Pnlo" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:45:18Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8744569,18.7164244,1215.93 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.9372503</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626718560</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546859</value>
+          </Data>
+          <Data name="FileSize">
+            <value>5917175</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R9%2BhN00i9RxU4%2FDrLg%2BXd8kI" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:47:06Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8742332,18.7165796,1222.96 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.31204107</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626826573</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546870</value>
+          </Data>
+          <Data name="FileSize">
+            <value>5374246</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R9%2Bm8F1Bwi6s41cZeLrv777Y" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:47:06Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8742332,18.7165796,1219.12 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.31204107</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626826573</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546863</value>
+          </Data>
+          <Data name="FileSize">
+            <value>5312463</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R9%2B8Rv8Dug8w6DYMIcavobqR" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:47:48Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8742557,18.7167396,1228.67 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.6997329</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626868603</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546875</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2976548</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R99KHH2XmDU9OCIJiRiOscXF" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:49:24Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8742919,18.7170696,1242.72 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.24754314</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>5.5277176</value>
+          </Data>
+          <Data name="Time">
+            <value>1770626964572</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546883</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2343714</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=zoMiAYm8R98dJBhsc7FjAJ0Vup%2FFHkgC" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T08:51:12Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8742835,18.7170841,1267.94 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.55568725</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770627072991</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546892</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4889667</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FsfXz%2Bn1agqN3VQIMcnRR8FRirtcfnnl" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:06:27Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8714828,18.7170448,1318.0 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>0.0</value>
+          </Data>
+          <Data name="Time">
+            <value>1770627987000</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546690</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1756634</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRuMFPav1b6XGYG6RggqERfG" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:17:43Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8719219,18.7168953,1393.46 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.48350364</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770628663026</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546913</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1684559</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRuTlUMoNjL5V66iCsCTUukk" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:17:43Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8719219,18.7168953,1393.46 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.48350364</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770628663026</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546910</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1950789</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRsjtRW4m46CNWaGzEJmtFVV" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:17:43Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8719219,18.7168953,1393.46 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.48350364</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770628663026</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546901</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3043234</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FsfXz%2Bn1agq5D1q9NO7S84x%2BsugCoYO6" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:18:43Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8719864,18.7168751,1341.0 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>0.0</value>
+          </Data>
+          <Data name="Time">
+            <value>1770628723000</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546696</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1872268</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRv6M2UqupwmMojz0amIzFKn" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:42:02Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8758771,18.7153841,1239.41 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630122625</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546919</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4741560</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRuqGRv1X7rebBuBc%2FEZTqnF" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:45:09Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8761772,18.7147799,1204.47 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.37707475</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630309594</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546940</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4636843</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRvxR%2F5oh8Xjynf6kLTBWQsW" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:45:09Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8761772,18.7147799,1204.47 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.37707475</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630309594</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546933</value>
+          </Data>
+          <Data name="FileSize">
+            <value>6480569</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRteuLXA15X62T9aMGVOIjJH" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:45:09Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8761772,18.7147799,1204.47 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.37707475</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630309594</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546924</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3030285</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRs%2BOPSsikhwz1CKMmElWpG9" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:47:40Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8756956,18.7144556,1210.6 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.23817208</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>9.740066</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630460591</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546949</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4787876</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRs71AvE0VnE5xCaWUgJ%2BqzT" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:49:20Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8756901,18.7139484,1208.07 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.42638108</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>10.304122</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630560602</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546956</value>
+          </Data>
+          <Data name="FileSize">
+            <value>5999831</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRv6QI%2B%2BA%2B3jEdRNm2PpL0Yn" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:50:38Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8753255,18.7141881,1178.49 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.73153085</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>7.1934958</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630638973</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546959</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4448464</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRtQ3uhm2tAuHUioFikOMyNd" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:53:44Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8759934,18.7141489,1154.82 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.25968692</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770630824595</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546962</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1995793</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=a7BMxw2QIRvqHGEzRAwwlqE%2BRrPJ8uMh" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T09:57:37Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8754906,18.7126874,1063.07 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.53466946</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1770631057029</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546972</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3003845</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=bDk1tVguVNppAEnQBdBmKIWcALx6R9b0" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T10:00:10Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8759281,18.7118862,1028.21 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.6514795</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>5.5885973</value>
+          </Data>
+          <Data name="Time">
+            <value>1770631210821</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572547044</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4975085</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=NeKYdXqNcs0gM0MNIIC2zmeomcMM4dkR" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T10:00:31Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8759308,18.711895,1033.0 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>0.0</value>
+          </Data>
+          <Data name="Time">
+            <value>1770631231000</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546703</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4112695</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=bDk1tVguVNoq79tVHv7OvYrMV%2Fqk7pvd" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T10:04:58Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8767194,18.7102254,1009.12 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.7110033</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770631498657</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572547053</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3928554</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=bDk1tVguVNr8mnnr2%2BH7Koq65ssS0gsb" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T10:05:40Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8765892,18.7099713,1002.41 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.41050562</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>6.275564</value>
+          </Data>
+          <Data name="Time">
+            <value>1770631540649</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572547061</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4365679</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=bDk1tVguVNqoGyTAKKJXo0zk55eiK2A1" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T10:07:18Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.876533,18.7097335,981.6 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.89956045</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.7</value>
+          </Data>
+          <Data name="Time">
+            <value>1770631638611</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572547064</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1116757</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=NeKYdXqNcs22hPfEoQlmpCmZMZlWhZQr" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2026-02-09T10:08:34Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>108.8764118,18.7097818,954.69 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.5243535</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>4.4441466</value>
+          </Data>
+          <Data name="Time">
+            <value>1770631714631</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1572546706</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3114214</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+    </Folder>
+    <Folder id="TbuluTrackFolder">
+      <name>轨迹</name>
+      <Placemark>
+        <name><![CDATA[轨迹片段1]]>
+        </name>
+        <description>
+          <div>通过“两步路”生成，http://www.2bulu.com</div>
+          <div>上传者:liuxun_LBL7538910</div>
+          <div>开始时间:2026-02-09 16:13:22</div>
+          <div>结束时间:2026-02-09 18:10:08</div>
+          <div>轨迹点数:410</div>
+          <div>本段里程:4504.463583008104米</div>
+          <div>最高海拔:1398.27米</div>
+          <div>最低海拔:948.97米</div>
+          <div>累计爬升:621.3800000000003米</div>
+          <div>累计下降:610.5700000000004米</div>
+        </description>
+        <gx:Track>
+          <gx:coord>108.8768119 18.7104396 948.97</gx:coord>
+          <gx:coord>108.8768149 18.7105123 948.97</gx:coord>
+          <gx:coord>108.8768398 18.7105988 949.53</gx:coord>
+          <gx:coord>108.8768585 18.7106954 950.13</gx:coord>
+          <gx:coord>108.8768792 18.7107894 951.08</gx:coord>
+          <gx:coord>108.876895 18.7108829 952.62</gx:coord>
+          <gx:coord>108.8768601 18.7109735 954.47</gx:coord>
+          <gx:coord>108.8768117 18.7110581 956.4</gx:coord>
+          <gx:coord>108.876743 18.7111272 958.27</gx:coord>
+          <gx:coord>108.8766917 18.7112054 959.9</gx:coord>
+          <gx:coord>108.8766444 18.7112941 960.98</gx:coord>
+          <gx:coord>108.8765705 18.7113624 962.06</gx:coord>
+          <gx:coord>108.8765571 18.7114032 962.71</gx:coord>
+          <gx:coord>108.8764967 18.7114469 963.15</gx:coord>
+          <gx:coord>108.876413 18.7114898 964.1</gx:coord>
+          <gx:coord>108.8763475 18.7115582 965.31</gx:coord>
+          <gx:coord>108.8762513 18.71162 966.94</gx:coord>
+          <gx:coord>108.8761685 18.711695 968.41</gx:coord>
+          <gx:coord>108.8760898 18.7117555 969.58</gx:coord>
+          <gx:coord>108.8759992 18.7117986 970.72</gx:coord>
+          <gx:coord>108.8759745 18.7117989 989.17</gx:coord>
+          <gx:coord>108.8759231 18.7118471 1000.96</gx:coord>
+          <gx:coord>108.875871 18.7119228 990.3</gx:coord>
+          <gx:coord>108.8758295 18.7120291 985.64</gx:coord>
+          <gx:coord>108.8757961 18.712129 983.91</gx:coord>
+          <gx:coord>108.8757723 18.7122399 983.25</gx:coord>
+          <gx:coord>108.8757268 18.7123381 983.54</gx:coord>
+          <gx:coord>108.8756733 18.712423 1004.35</gx:coord>
+          <gx:coord>108.8756473 18.7124432 1016.04</gx:coord>
+          <gx:coord>108.8755917 18.7125031 1021.94</gx:coord>
+          <gx:coord>108.8755454 18.7126167 1004.72</gx:coord>
+          <gx:coord>108.8755008 18.7127236 996.75</gx:coord>
+          <gx:coord>108.875507 18.7128219 996.77</gx:coord>
+          <gx:coord>108.8754804 18.7129113 1002.26</gx:coord>
+          <gx:coord>108.875459 18.7130045 1005.25</gx:coord>
+          <gx:coord>108.8754293 18.7130927 1007.38</gx:coord>
+          <gx:coord>108.8754147 18.7131992 1014.35</gx:coord>
+          <gx:coord>108.8754096 18.7132955 1023.31</gx:coord>
+          <gx:coord>108.875428 18.7133932 1028.67</gx:coord>
+          <gx:coord>108.8754499 18.7134285 1032.3</gx:coord>
+          <gx:coord>108.8754593 18.7135051 1036.44</gx:coord>
+          <gx:coord>108.8754637 18.713534 1039.2</gx:coord>
+          <gx:coord>108.8754787 18.7136103 1041.16</gx:coord>
+          <gx:coord>108.875537 18.7137068 1043.9</gx:coord>
+          <gx:coord>108.8756138 18.713799 1046.02</gx:coord>
+          <gx:coord>108.8756917 18.7138751 1047.27</gx:coord>
+          <gx:coord>108.875669 18.7139621 1048.0</gx:coord>
+          <gx:coord>108.8757234 18.714026 1048.51</gx:coord>
+          <gx:coord>108.8756626 18.714055 1048.92</gx:coord>
+          <gx:coord>108.8755816 18.7141218 1049.17</gx:coord>
+          <gx:coord>108.8756116 18.7141964 1049.32</gx:coord>
+          <gx:coord>108.8756867 18.714273 1049.55</gx:coord>
+          <gx:coord>108.875724 18.7143732 1049.63</gx:coord>
+          <gx:coord>108.8757488 18.7144744 1050.67</gx:coord>
+          <gx:coord>108.8757003 18.7145515 1037.75</gx:coord>
+          <gx:coord>108.8755857 18.7145456 1037.34</gx:coord>
+          <gx:coord>108.8754879 18.7145115 1042.61</gx:coord>
+          <gx:coord>108.8754611 18.7144175 1050.68</gx:coord>
+          <gx:coord>108.8754256 18.7143166 1050.88</gx:coord>
+          <gx:coord>108.8753515 18.7142518 1058.2</gx:coord>
+          <gx:coord>108.8753289 18.7142003 1064.16</gx:coord>
+          <gx:coord>108.8753896 18.7142492 1070.18</gx:coord>
+          <gx:coord>108.8754079 18.7143508 1053.39</gx:coord>
+          <gx:coord>108.8754166 18.7144574 1050.25</gx:coord>
+          <gx:coord>108.8754394 18.7145633 1056.49</gx:coord>
+          <gx:coord>108.8755277 18.7146339 1057.85</gx:coord>
+          <gx:coord>108.8756304 18.7146619 1056.72</gx:coord>
+          <gx:coord>108.8756455 18.7147504 1054.36</gx:coord>
+          <gx:coord>108.8756622 18.7148556 1055.32</gx:coord>
+          <gx:coord>108.8757029 18.7149428 1048.51</gx:coord>
+          <gx:coord>108.8757291 18.7150348 1043.14</gx:coord>
+          <gx:coord>108.8757787 18.7150028 1040.77</gx:coord>
+          <gx:coord>108.8758546 18.715025 1039.64</gx:coord>
+          <gx:coord>108.8758902 18.715111 1040.68</gx:coord>
+          <gx:coord>108.8759725 18.71517 1040.12</gx:coord>
+          <gx:coord>108.8760236 18.7151823 1079.97</gx:coord>
+          <gx:coord>108.8761342 18.7151728 1111.33</gx:coord>
+          <gx:coord>108.8762065 18.7150683 1127.46</gx:coord>
+          <gx:coord>108.8762276 18.714956 1137.1</gx:coord>
+          <gx:coord>108.8761503 18.7149524 1106.49</gx:coord>
+          <gx:coord>108.8761326 18.7150268 1090.63</gx:coord>
+          <gx:coord>108.8761693 18.7151201 1088.2</gx:coord>
+          <gx:coord>108.8761881 18.7152074 1108.77</gx:coord>
+          <gx:coord>108.8761234 18.7152204 1105.99</gx:coord>
+          <gx:coord>108.8760727 18.7152921 1117.78</gx:coord>
+          <gx:coord>108.8759857 18.71531 1109.67</gx:coord>
+          <gx:coord>108.875908 18.7153602 1109.32</gx:coord>
+          <gx:coord>108.8758491 18.7154357 1115.2</gx:coord>
+          <gx:coord>108.8757869 18.7155099 1116.3</gx:coord>
+          <gx:coord>108.8757083 18.7155618 1116.62</gx:coord>
+          <gx:coord>108.8756844 18.7154973 1115.89</gx:coord>
+          <gx:coord>108.8756271 18.7155237 1125.78</gx:coord>
+          <gx:coord>108.8755499 18.7155863 1152.48</gx:coord>
+          <gx:coord>108.8754813 18.7156509 1168.15</gx:coord>
+          <gx:coord>108.8754424 18.7157329 1176.92</gx:coord>
+          <gx:coord>108.87538 18.7157991 1181.86</gx:coord>
+          <gx:coord>108.8752914 18.7158368 1185.15</gx:coord>
+          <gx:coord>108.8752572 18.7158283 1191.29</gx:coord>
+          <gx:coord>108.8751855 18.715846 1202.04</gx:coord>
+          <gx:coord>108.8751001 18.7158786 1211.33</gx:coord>
+          <gx:coord>108.8750521 18.7159024 1219.06</gx:coord>
+          <gx:coord>108.8749684 18.7159445 1223.58</gx:coord>
+          <gx:coord>108.8749179 18.7160217 1228.3</gx:coord>
+          <gx:coord>108.8748763 18.7161119 1231.25</gx:coord>
+          <gx:coord>108.8749271 18.7160926 1214.82</gx:coord>
+          <gx:coord>108.8748743 18.7161154 1206.13</gx:coord>
+          <gx:coord>108.8747896 18.7161509 1201.46</gx:coord>
+          <gx:coord>108.874671 18.7161368 1199.09</gx:coord>
+          <gx:coord>108.874658 18.7161136 1221.06</gx:coord>
+          <gx:coord>108.8746818 18.7161975 1233.63</gx:coord>
+          <gx:coord>108.874609 18.7162505 1218.3</gx:coord>
+          <gx:coord>108.8745216 18.7163356 1209.6</gx:coord>
+          <gx:coord>108.8744569 18.7164244 1209.08</gx:coord>
+          <gx:coord>108.8743689 18.7164324 1211.57</gx:coord>
+          <gx:coord>108.874358 18.7163524 1213.11</gx:coord>
+          <gx:coord>108.8744354 18.7163132 1212.77</gx:coord>
+          <gx:coord>108.8744509 18.7163732 1212.06</gx:coord>
+          <gx:coord>108.8744178 18.716462 1211.89</gx:coord>
+          <gx:coord>108.8743382 18.7165374 1215.38</gx:coord>
+          <gx:coord>108.8742332 18.7165796 1216.63</gx:coord>
+          <gx:coord>108.8742421 18.7166467 1219.19</gx:coord>
+          <gx:coord>108.8742557 18.7167396 1221.88</gx:coord>
+          <gx:coord>108.8743073 18.71684 1224.19</gx:coord>
+          <gx:coord>108.8743915 18.7169153 1228.8</gx:coord>
+          <gx:coord>108.874359 18.7169837 1236.82</gx:coord>
+          <gx:coord>108.8742919 18.7170696 1240.34</gx:coord>
+          <gx:coord>108.8743024 18.7171568 1240.98</gx:coord>
+          <gx:coord>108.8743547 18.7172442 1245.44</gx:coord>
+          <gx:coord>108.8743229 18.7173185 1252.12</gx:coord>
+          <gx:coord>108.8742765 18.7173463 1264.27</gx:coord>
+          <gx:coord>108.8743331 18.7173504 1273.78</gx:coord>
+          <gx:coord>108.8743722 18.7172783 1281.55</gx:coord>
+          <gx:coord>108.8743471 18.7171704 1285.55</gx:coord>
+          <gx:coord>108.8742835 18.7170841 1277.15</gx:coord>
+          <gx:coord>108.8741719 18.7170437 1272.67</gx:coord>
+          <gx:coord>108.8742117 18.7171336 1270.77</gx:coord>
+          <gx:coord>108.8741763 18.7172263 1269.55</gx:coord>
+          <gx:coord>108.8741527 18.7173193 1269.15</gx:coord>
+          <gx:coord>108.8740988 18.7173994 1270.15</gx:coord>
+          <gx:coord>108.8740517 18.7174898 1271.94</gx:coord>
+          <gx:coord>108.873964 18.7174879 1274.74</gx:coord>
+          <gx:coord>108.8739303 18.7174727 1277.8</gx:coord>
+          <gx:coord>108.8738258 18.7174419 1279.49</gx:coord>
+          <gx:coord>108.8738619 18.7173945 1280.72</gx:coord>
+          <gx:coord>108.8739492 18.7173337 1282.29</gx:coord>
+          <gx:coord>108.8740585 18.7173246 1283.82</gx:coord>
+          <gx:coord>108.8740171 18.7173297 1300.45</gx:coord>
+          <gx:coord>108.8739237 18.7173226 1311.69</gx:coord>
+          <gx:coord>108.873864 18.7173158 1317.97</gx:coord>
+          <gx:coord>108.8737759 18.7172802 1319.92</gx:coord>
+          <gx:coord>108.8736562 18.7172401 1318.43</gx:coord>
+          <gx:coord>108.8735164 18.7172311 1317.32</gx:coord>
+          <gx:coord>108.8734302 18.717245 1318.64</gx:coord>
+          <gx:coord>108.8733352 18.7172319 1323.66</gx:coord>
+          <gx:coord>108.8732528 18.7171866 1331.28</gx:coord>
+          <gx:coord>108.8732048 18.7170955 1335.63</gx:coord>
+          <gx:coord>108.8731351 18.7170278 1337.89</gx:coord>
+          <gx:coord>108.8730981 18.7169365 1339.17</gx:coord>
+          <gx:coord>108.8730902 18.7168385 1339.87</gx:coord>
+          <gx:coord>108.8730325 18.7167913 1340.62</gx:coord>
+          <gx:coord>108.8729576 18.7168369 1340.86</gx:coord>
+          <gx:coord>108.8728515 18.7168618 1340.83</gx:coord>
+          <gx:coord>108.872729 18.7168209 1341.04</gx:coord>
+          <gx:coord>108.8725956 18.7168219 1341.71</gx:coord>
+          <gx:coord>108.8724871 18.7167968 1342.37</gx:coord>
+          <gx:coord>108.8724395 18.7168453 1343.26</gx:coord>
+          <gx:coord>108.8723702 18.7168952 1345.08</gx:coord>
+          <gx:coord>108.8722847 18.7168957 1323.28</gx:coord>
+          <gx:coord>108.8721854 18.7169152 1311.07</gx:coord>
+          <gx:coord>108.8721364 18.7169655 1303.75</gx:coord>
+          <gx:coord>108.8721936 18.7169522 1300.96</gx:coord>
+          <gx:coord>108.8723055 18.7169303 1298.36</gx:coord>
+          <gx:coord>108.8722642 18.7169157 1301.02</gx:coord>
+          <gx:coord>108.8721767 18.7168871 1313.78</gx:coord>
+          <gx:coord>108.8720681 18.7168799 1330.0</gx:coord>
+          <gx:coord>108.8720105 18.716887 1344.89</gx:coord>
+          <gx:coord>108.8719204 18.7169199 1355.96</gx:coord>
+          <gx:coord>108.8718251 18.7169558 1366.47</gx:coord>
+          <gx:coord>108.8717173 18.7169635 1374.15</gx:coord>
+          <gx:coord>108.8716213 18.7169964 1380.55</gx:coord>
+          <gx:coord>108.8715223 18.7170403 1385.95</gx:coord>
+          <gx:coord>108.871471 18.7170724 1390.43</gx:coord>
+          <gx:coord>108.871442 18.7169858 1394.58</gx:coord>
+          <gx:coord>108.8714606 18.7169872 1396.78</gx:coord>
+          <gx:coord>108.8715566 18.716989 1398.24</gx:coord>
+          <gx:coord>108.8716576 18.7169799 1398.27</gx:coord>
+          <gx:coord>108.8717523 18.7169464 1398.23</gx:coord>
+          <gx:coord>108.8716881 18.7169503 1395.89</gx:coord>
+          <gx:coord>108.8715876 18.716975 1395.67</gx:coord>
+          <gx:coord>108.8714968 18.7169857 1393.26</gx:coord>
+          <gx:coord>108.8715392 18.7169911 1393.34</gx:coord>
+          <gx:coord>108.8716243 18.7169446 1394.41</gx:coord>
+          <gx:coord>108.8717382 18.7169331 1394.72</gx:coord>
+          <gx:coord>108.871852 18.7169141 1394.71</gx:coord>
+          <gx:coord>108.8719219 18.7168953 1391.54</gx:coord>
+          <gx:coord>108.8720148 18.7168984 1390.43</gx:coord>
+          <gx:coord>108.8721034 18.7168555 1389.07</gx:coord>
+          <gx:coord>108.8721758 18.7168944 1387.51</gx:coord>
+          <gx:coord>108.8722695 18.7169127 1386.21</gx:coord>
+          <gx:coord>108.8722334 18.7169645 1383.77</gx:coord>
+          <gx:coord>108.8721747 18.7170443 1379.27</gx:coord>
+          <gx:coord>108.8722499 18.7170796 1374.35</gx:coord>
+          <gx:coord>108.8723523 18.7170757 1367.77</gx:coord>
+          <gx:coord>108.87243 18.7169985 1363.48</gx:coord>
+          <gx:coord>108.8725418 18.7169495 1361.45</gx:coord>
+          <gx:coord>108.8726644 18.7169782 1359.85</gx:coord>
+          <gx:coord>108.872785 18.7170095 1357.86</gx:coord>
+          <gx:coord>108.8729023 18.7170615 1355.9</gx:coord>
+          <gx:coord>108.8729943 18.7170271 1353.82</gx:coord>
+          <gx:coord>108.8730962 18.717049 1352.26</gx:coord>
+          <gx:coord>108.8731681 18.7171359 1350.73</gx:coord>
+          <gx:coord>108.8732152 18.7172247 1349.63</gx:coord>
+          <gx:coord>108.8732852 18.7172914 1348.75</gx:coord>
+          <gx:coord>108.8733372 18.7173752 1347.44</gx:coord>
+          <gx:coord>108.873375 18.7173793 1346.63</gx:coord>
+          <gx:coord>108.8734613 18.7173418 1345.68</gx:coord>
+          <gx:coord>108.8735677 18.7172875 1345.0</gx:coord>
+          <gx:coord>108.8736682 18.7173072 1341.57</gx:coord>
+          <gx:coord>108.8737788 18.7173374 1337.03</gx:coord>
+          <gx:coord>108.8738939 18.7173408 1334.93</gx:coord>
+          <gx:coord>108.8739992 18.7174102 1333.85</gx:coord>
+          <gx:coord>108.8740947 18.7174115 1333.8</gx:coord>
+          <gx:coord>108.8741402 18.7173357 1335.51</gx:coord>
+          <gx:coord>108.8741535 18.7172834 1336.71</gx:coord>
+          <gx:coord>108.8741361 18.7172573 1337.44</gx:coord>
+          <gx:coord>108.8741041 18.7173522 1345.82</gx:coord>
+          <gx:coord>108.8740188 18.7174198 1349.62</gx:coord>
+          <gx:coord>108.8739259 18.7174922 1343.13</gx:coord>
+          <gx:coord>108.8738328 18.7175256 1333.14</gx:coord>
+          <gx:coord>108.8737447 18.7175787 1327.1</gx:coord>
+          <gx:coord>108.8737899 18.7175552 1324.34</gx:coord>
+          <gx:coord>108.8739088 18.7175549 1322.5</gx:coord>
+          <gx:coord>108.8740266 18.7175607 1321.47</gx:coord>
+          <gx:coord>108.874092 18.7174815 1320.91</gx:coord>
+          <gx:coord>108.8741536 18.7173882 1320.61</gx:coord>
+          <gx:coord>108.8742277 18.7173148 1320.98</gx:coord>
+          <gx:coord>108.8742154 18.7173233 1321.6</gx:coord>
+          <gx:coord>108.8742766 18.7173445 1330.14</gx:coord>
+          <gx:coord>108.8742568 18.7172944 1334.83</gx:coord>
+          <gx:coord>108.8742241 18.7172076 1337.5</gx:coord>
+          <gx:coord>108.8742349 18.7171124 1339.01</gx:coord>
+          <gx:coord>108.8743165 18.7170515 1329.73</gx:coord>
+          <gx:coord>108.8743647 18.7169978 1324.45</gx:coord>
+          <gx:coord>108.8743603 18.7170583 1320.53</gx:coord>
+          <gx:coord>108.8744417 18.7171281 1317.99</gx:coord>
+          <gx:coord>108.8744729 18.7172411 1316.0</gx:coord>
+          <gx:coord>108.8744784 18.7173665 1313.6</gx:coord>
+          <gx:coord>108.8744493 18.7174671 1311.1</gx:coord>
+          <gx:coord>108.8744989 18.7174518 1307.56</gx:coord>
+          <gx:coord>108.8744943 18.7173608 1304.51</gx:coord>
+          <gx:coord>108.8744494 18.7172399 1302.8</gx:coord>
+          <gx:coord>108.874501 18.7171456 1299.49</gx:coord>
+          <gx:coord>108.8745803 18.7170558 1295.67</gx:coord>
+          <gx:coord>108.8745102 18.7169833 1292.99</gx:coord>
+          <gx:coord>108.8744834 18.7168842 1291.5</gx:coord>
+          <gx:coord>108.8745109 18.7167786 1291.93</gx:coord>
+          <gx:coord>108.8744762 18.7166913 1292.1</gx:coord>
+          <gx:coord>108.8744846 18.7165862 1291.11</gx:coord>
+          <gx:coord>108.8745051 18.7164913 1290.48</gx:coord>
+          <gx:coord>108.8745247 18.716434 1290.06</gx:coord>
+          <gx:coord>108.8745838 18.7163776 1289.44</gx:coord>
+          <gx:coord>108.8746672 18.7163182 1287.1</gx:coord>
+          <gx:coord>108.8746686 18.7163929 1297.5</gx:coord>
+          <gx:coord>108.8747122 18.7164914 1303.65</gx:coord>
+          <gx:coord>108.8747425 18.7164535 1306.95</gx:coord>
+          <gx:coord>108.874739 18.7163559 1308.88</gx:coord>
+          <gx:coord>108.8747103 18.7162464 1292.29</gx:coord>
+          <gx:coord>108.8747484 18.7161568 1281.0</gx:coord>
+          <gx:coord>108.8748051 18.7160748 1274.86</gx:coord>
+          <gx:coord>108.8748016 18.7160933 1271.62</gx:coord>
+          <gx:coord>108.8748509 18.7161594 1267.07</gx:coord>
+          <gx:coord>108.8749492 18.7161454 1262.68</gx:coord>
+          <gx:coord>108.8749868 18.7160663 1258.08</gx:coord>
+          <gx:coord>108.8749472 18.7159777 1256.04</gx:coord>
+          <gx:coord>108.8749779 18.7158883 1271.66</gx:coord>
+          <gx:coord>108.8750133 18.7157904 1278.09</gx:coord>
+          <gx:coord>108.8751061 18.7158135 1277.72</gx:coord>
+          <gx:coord>108.8752049 18.7157986 1274.67</gx:coord>
+          <gx:coord>108.8753022 18.7157645 1272.66</gx:coord>
+          <gx:coord>108.8753946 18.7157097 1271.87</gx:coord>
+          <gx:coord>108.8754878 18.7156456 1270.36</gx:coord>
+          <gx:coord>108.8755753 18.7155964 1263.72</gx:coord>
+          <gx:coord>108.875627 18.7155206 1257.79</gx:coord>
+          <gx:coord>108.8756951 18.715425 1254.7</gx:coord>
+          <gx:coord>108.8757519 18.7153381 1252.59</gx:coord>
+          <gx:coord>108.8757433 18.7153905 1251.25</gx:coord>
+          <gx:coord>108.8758078 18.7153952 1249.72</gx:coord>
+          <gx:coord>108.8758053 18.7153949 1246.67</gx:coord>
+          <gx:coord>108.8758771 18.7153841 1244.43</gx:coord>
+          <gx:coord>108.8759598 18.7153364 1242.27</gx:coord>
+          <gx:coord>108.8760424 18.7152577 1238.48</gx:coord>
+          <gx:coord>108.8761452 18.7151931 1233.97</gx:coord>
+          <gx:coord>108.8761638 18.7151062 1229.37</gx:coord>
+          <gx:coord>108.8761811 18.7150058 1225.77</gx:coord>
+          <gx:coord>108.8762526 18.7150037 1221.89</gx:coord>
+          <gx:coord>108.8763524 18.7149962 1219.47</gx:coord>
+          <gx:coord>108.8764412 18.7149417 1217.74</gx:coord>
+          <gx:coord>108.8763963 18.7148708 1197.49</gx:coord>
+          <gx:coord>108.8763698 18.7147712 1184.43</gx:coord>
+          <gx:coord>108.8762742 18.7147451 1193.79</gx:coord>
+          <gx:coord>108.8761772 18.7147799 1198.01</gx:coord>
+          <gx:coord>108.8761803 18.7147342 1199.82</gx:coord>
+          <gx:coord>108.8761183 18.7147389 1199.95</gx:coord>
+          <gx:coord>108.8760161 18.7147472 1197.92</gx:coord>
+          <gx:coord>108.8759098 18.714761 1198.2</gx:coord>
+          <gx:coord>108.8758046 18.7147195 1201.46</gx:coord>
+          <gx:coord>108.8757147 18.7146644 1204.96</gx:coord>
+          <gx:coord>108.8756702 18.7146169 1200.63</gx:coord>
+          <gx:coord>108.8757352 18.7145449 1181.32</gx:coord>
+          <gx:coord>108.875696 18.7145418 1168.62</gx:coord>
+          <gx:coord>108.875735 18.7145014 1159.7</gx:coord>
+          <gx:coord>108.8757088 18.7144146 1154.11</gx:coord>
+          <gx:coord>108.8756956 18.7144556 1150.79</gx:coord>
+          <gx:coord>108.8757149 18.7144103 1174.8</gx:coord>
+          <gx:coord>108.8757621 18.714332 1186.58</gx:coord>
+          <gx:coord>108.8758054 18.7142297 1193.92</gx:coord>
+          <gx:coord>108.8758539 18.714123 1197.34</gx:coord>
+          <gx:coord>108.8758337 18.7140211 1199.89</gx:coord>
+          <gx:coord>108.8757751 18.7139425 1187.46</gx:coord>
+          <gx:coord>108.8757397 18.7138658 1190.38</gx:coord>
+          <gx:coord>108.8756901 18.7139484 1200.75</gx:coord>
+          <gx:coord>108.8756238 18.7140496 1202.28</gx:coord>
+          <gx:coord>108.8755603 18.714151 1202.12</gx:coord>
+          <gx:coord>108.8755241 18.7142559 1200.73</gx:coord>
+          <gx:coord>108.8754522 18.7143229 1199.04</gx:coord>
+          <gx:coord>108.8753753 18.7142864 1196.81</gx:coord>
+          <gx:coord>108.8753255 18.7141881 1192.9</gx:coord>
+          <gx:coord>108.8753556 18.7140931 1185.74</gx:coord>
+          <gx:coord>108.8753993 18.7139978 1178.92</gx:coord>
+          <gx:coord>108.8755085 18.7140124 1171.67</gx:coord>
+          <gx:coord>108.875594 18.7140925 1167.28</gx:coord>
+          <gx:coord>108.8756403 18.7141491 1152.58</gx:coord>
+          <gx:coord>108.8757079 18.7142141 1137.85</gx:coord>
+          <gx:coord>108.875803 18.7142583 1127.48</gx:coord>
+          <gx:coord>108.8758938 18.7143112 1120.57</gx:coord>
+          <gx:coord>108.8760044 18.7142889 1115.4</gx:coord>
+          <gx:coord>108.8760514 18.714197 1112.04</gx:coord>
+          <gx:coord>108.876133 18.7138937 1110.36</gx:coord>
+          <gx:coord>108.8761961 18.7137084 1143.59</gx:coord>
+          <gx:coord>108.8761596 18.7137088 1167.08</gx:coord>
+          <gx:coord>108.8760732 18.7138019 1177.85</gx:coord>
+          <gx:coord>108.8760767 18.7137721 1181.33</gx:coord>
+          <gx:coord>108.8760501 18.7139069 1184.74</gx:coord>
+          <gx:coord>108.8760148 18.7140327 1179.61</gx:coord>
+          <gx:coord>108.8759934 18.7141489 1172.17</gx:coord>
+          <gx:coord>108.8759017 18.7141516 1164.29</gx:coord>
+          <gx:coord>108.8758257 18.7140791 1158.29</gx:coord>
+          <gx:coord>108.8757397 18.714143 1154.48</gx:coord>
+          <gx:coord>108.8757193 18.7140934 1139.69</gx:coord>
+          <gx:coord>108.8757392 18.7140049 1125.38</gx:coord>
+          <gx:coord>108.875761 18.7138874 1115.15</gx:coord>
+          <gx:coord>108.8757338 18.7137767 1108.04</gx:coord>
+          <gx:coord>108.8756599 18.7137139 1100.34</gx:coord>
+          <gx:coord>108.875593 18.713628 1092.27</gx:coord>
+          <gx:coord>108.8755517 18.7135274 1080.95</gx:coord>
+          <gx:coord>108.8755283 18.7134298 1075.33</gx:coord>
+          <gx:coord>108.8755203 18.7133575 1072.52</gx:coord>
+          <gx:coord>108.8754705 18.7132846 1070.97</gx:coord>
+          <gx:coord>108.875438 18.7132012 1070.09</gx:coord>
+          <gx:coord>108.8754347 18.7131683 1067.26</gx:coord>
+          <gx:coord>108.8754301 18.7130818 1063.99</gx:coord>
+          <gx:coord>108.8754241 18.7129859 1062.06</gx:coord>
+          <gx:coord>108.8754675 18.712876 1060.92</gx:coord>
+          <gx:coord>108.8755 18.712763 1057.63</gx:coord>
+          <gx:coord>108.8754906 18.7126874 1054.89</gx:coord>
+          <gx:coord>108.8755366 18.7126192 1053.21</gx:coord>
+          <gx:coord>108.8755799 18.7125328 1056.73</gx:coord>
+          <gx:coord>108.8756659 18.712455 1058.31</gx:coord>
+          <gx:coord>108.875715 18.7123646 1051.59</gx:coord>
+          <gx:coord>108.8757242 18.7123209 1047.12</gx:coord>
+          <gx:coord>108.8757792 18.7122544 1044.24</gx:coord>
+          <gx:coord>108.8758191 18.7121739 1049.6</gx:coord>
+          <gx:coord>108.8758355 18.7120641 1051.81</gx:coord>
+          <gx:coord>108.8758628 18.7119673 1052.45</gx:coord>
+          <gx:coord>108.8759281 18.7118862 1052.73</gx:coord>
+          <gx:coord>108.8759878 18.7118101 1051.79</gx:coord>
+          <gx:coord>108.8760787 18.7117618 1050.25</gx:coord>
+          <gx:coord>108.8761649 18.7116912 1049.36</gx:coord>
+          <gx:coord>108.8762361 18.7116159 1048.8</gx:coord>
+          <gx:coord>108.8762939 18.7115385 1036.13</gx:coord>
+          <gx:coord>108.8763369 18.7114572 1028.66</gx:coord>
+          <gx:coord>108.8764167 18.7114004 1034.8</gx:coord>
+          <gx:coord>108.8765063 18.7113578 1038.07</gx:coord>
+          <gx:coord>108.8765549 18.7113616 1018.64</gx:coord>
+          <gx:coord>108.8765898 18.7113065 1007.31</gx:coord>
+          <gx:coord>108.8766692 18.7112487 1019.86</gx:coord>
+          <gx:coord>108.8767138 18.7111567 1026.1</gx:coord>
+          <gx:coord>108.8767558 18.7110677 1028.14</gx:coord>
+          <gx:coord>108.8768427 18.7109923 1028.62</gx:coord>
+          <gx:coord>108.8769215 18.7109189 1028.41</gx:coord>
+          <gx:coord>108.8769324 18.7108063 1004.99</gx:coord>
+          <gx:coord>108.8769325 18.710684 992.86</gx:coord>
+          <gx:coord>108.8768913 18.7105911 986.39</gx:coord>
+          <gx:coord>108.8768342 18.7105115 982.32</gx:coord>
+          <gx:coord>108.8767825 18.7104272 979.09</gx:coord>
+          <gx:coord>108.8767571 18.7103222 993.37</gx:coord>
+          <gx:coord>108.8767194 18.7102254 1000.37</gx:coord>
+          <gx:coord>108.8767069 18.7101306 1001.97</gx:coord>
+          <gx:coord>108.8766475 18.7100609 1000.85</gx:coord>
+          <gx:coord>108.8765892 18.7099713 1001.26</gx:coord>
+          <gx:coord>108.8766307 18.7098852 1002.17</gx:coord>
+          <gx:coord>108.8766626 18.7097947 995.77</gx:coord>
+          <gx:coord>108.8766344 18.7097058 990.22</gx:coord>
+          <gx:coord>108.8765987 18.7096742 985.29</gx:coord>
+          <gx:coord>108.876533 18.7097335 981.6</gx:coord>
+          <gx:coord>108.8764118 18.7097818 976.48</gx:coord>
+          <gx:coord>108.8763206 18.7097191 966.76</gx:coord>
+          <gx:coord>108.876215 18.7096721 959.78</gx:coord>
+          <gx:coord>108.8761761 18.7096917 955.14</gx:coord>
+          <gx:coord>108.8761761 18.7096917 955.14</gx:coord>
+          <when>2026-02-09T08:13:22Z</when>
+          <when>2026-02-09T08:13:52Z</when>
+          <when>2026-02-09T08:14:16Z</when>
+          <when>2026-02-09T08:14:30Z</when>
+          <when>2026-02-09T08:14:52Z</when>
+          <when>2026-02-09T08:15:10Z</when>
+          <when>2026-02-09T08:15:24Z</when>
+          <when>2026-02-09T08:15:40Z</when>
+          <when>2026-02-09T08:16:00Z</when>
+          <when>2026-02-09T08:16:18Z</when>
+          <when>2026-02-09T08:16:38Z</when>
+          <when>2026-02-09T08:16:48Z</when>
+          <when>2026-02-09T08:17:00Z</when>
+          <when>2026-02-09T08:17:20Z</when>
+          <when>2026-02-09T08:17:38Z</when>
+          <when>2026-02-09T08:18:00Z</when>
+          <when>2026-02-09T08:18:12Z</when>
+          <when>2026-02-09T08:18:28Z</when>
+          <when>2026-02-09T08:18:40Z</when>
+          <when>2026-02-09T08:18:54Z</when>
+          <when>2026-02-09T08:18:58Z</when>
+          <when>2026-02-09T08:19:20Z</when>
+          <when>2026-02-09T08:19:52Z</when>
+          <when>2026-02-09T08:20:06Z</when>
+          <when>2026-02-09T08:20:18Z</when>
+          <when>2026-02-09T08:20:26Z</when>
+          <when>2026-02-09T08:20:39Z</when>
+          <when>2026-02-09T08:20:55Z</when>
+          <when>2026-02-09T08:21:02Z</when>
+          <when>2026-02-09T08:21:38Z</when>
+          <when>2026-02-09T08:21:44Z</when>
+          <when>2026-02-09T08:21:58Z</when>
+          <when>2026-02-09T08:22:30Z</when>
+          <when>2026-02-09T08:22:36Z</when>
+          <when>2026-02-09T08:22:46Z</when>
+          <when>2026-02-09T08:22:54Z</when>
+          <when>2026-02-09T08:23:06Z</when>
+          <when>2026-02-09T08:23:16Z</when>
+          <when>2026-02-09T08:23:28Z</when>
+          <when>2026-02-09T08:23:34Z</when>
+          <when>2026-02-09T08:23:50Z</when>
+          <when>2026-02-09T08:23:52Z</when>
+          <when>2026-02-09T08:24:02Z</when>
+          <when>2026-02-09T08:24:22Z</when>
+          <when>2026-02-09T08:24:28Z</when>
+          <when>2026-02-09T08:24:34Z</when>
+          <when>2026-02-09T08:24:46Z</when>
+          <when>2026-02-09T08:24:58Z</when>
+          <when>2026-02-09T08:25:10Z</when>
+          <when>2026-02-09T08:25:21Z</when>
+          <when>2026-02-09T08:25:34Z</when>
+          <when>2026-02-09T08:25:41Z</when>
+          <when>2026-02-09T08:25:54Z</when>
+          <when>2026-02-09T08:26:28Z</when>
+          <when>2026-02-09T08:26:50Z</when>
+          <when>2026-02-09T08:27:02Z</when>
+          <when>2026-02-09T08:27:06Z</when>
+          <when>2026-02-09T08:27:22Z</when>
+          <when>2026-02-09T08:27:29Z</when>
+          <when>2026-02-09T08:27:43Z</when>
+          <when>2026-02-09T08:27:49Z</when>
+          <when>2026-02-09T08:28:12Z</when>
+          <when>2026-02-09T08:28:32Z</when>
+          <when>2026-02-09T08:28:56Z</when>
+          <when>2026-02-09T08:29:32Z</when>
+          <when>2026-02-09T08:29:40Z</when>
+          <when>2026-02-09T08:29:46Z</when>
+          <when>2026-02-09T08:29:58Z</when>
+          <when>2026-02-09T08:30:36Z</when>
+          <when>2026-02-09T08:30:44Z</when>
+          <when>2026-02-09T08:31:04Z</when>
+          <when>2026-02-09T08:31:24Z</when>
+          <when>2026-02-09T08:31:36Z</when>
+          <when>2026-02-09T08:31:48Z</when>
+          <when>2026-02-09T08:32:02Z</when>
+          <when>2026-02-09T08:32:10Z</when>
+          <when>2026-02-09T08:32:30Z</when>
+          <when>2026-02-09T08:32:43Z</when>
+          <when>2026-02-09T08:33:28Z</when>
+          <when>2026-02-09T08:33:36Z</when>
+          <when>2026-02-09T08:33:48Z</when>
+          <when>2026-02-09T08:34:05Z</when>
+          <when>2026-02-09T08:34:18Z</when>
+          <when>2026-02-09T08:34:40Z</when>
+          <when>2026-02-09T08:35:12Z</when>
+          <when>2026-02-09T08:35:36Z</when>
+          <when>2026-02-09T08:36:04Z</when>
+          <when>2026-02-09T08:36:36Z</when>
+          <when>2026-02-09T08:36:51Z</when>
+          <when>2026-02-09T08:37:06Z</when>
+          <when>2026-02-09T08:37:24Z</when>
+          <when>2026-02-09T08:39:30Z</when>
+          <when>2026-02-09T08:39:44Z</when>
+          <when>2026-02-09T08:40:12Z</when>
+          <when>2026-02-09T08:40:24Z</when>
+          <when>2026-02-09T08:40:38Z</when>
+          <when>2026-02-09T08:40:45Z</when>
+          <when>2026-02-09T08:40:53Z</when>
+          <when>2026-02-09T08:41:06Z</when>
+          <when>2026-02-09T08:41:22Z</when>
+          <when>2026-02-09T08:41:26Z</when>
+          <when>2026-02-09T08:41:48Z</when>
+          <when>2026-02-09T08:42:10Z</when>
+          <when>2026-02-09T08:42:24Z</when>
+          <when>2026-02-09T08:42:44Z</when>
+          <when>2026-02-09T08:42:58Z</when>
+          <when>2026-02-09T08:43:04Z</when>
+          <when>2026-02-09T08:44:09Z</when>
+          <when>2026-02-09T08:44:11Z</when>
+          <when>2026-02-09T08:44:26Z</when>
+          <when>2026-02-09T08:44:36Z</when>
+          <when>2026-02-09T08:45:04Z</when>
+          <when>2026-02-09T08:45:18Z</when>
+          <when>2026-02-09T08:45:40Z</when>
+          <when>2026-02-09T08:45:52Z</when>
+          <when>2026-02-09T08:46:00Z</when>
+          <when>2026-02-09T08:46:20Z</when>
+          <when>2026-02-09T08:46:38Z</when>
+          <when>2026-02-09T08:46:58Z</when>
+          <when>2026-02-09T08:47:06Z</when>
+          <when>2026-02-09T08:47:28Z</when>
+          <when>2026-02-09T08:47:48Z</when>
+          <when>2026-02-09T08:48:00Z</when>
+          <when>2026-02-09T08:48:12Z</when>
+          <when>2026-02-09T08:49:08Z</when>
+          <when>2026-02-09T08:49:24Z</when>
+          <when>2026-02-09T08:49:38Z</when>
+          <when>2026-02-09T08:50:10Z</when>
+          <when>2026-02-09T08:50:21Z</when>
+          <when>2026-02-09T08:50:24Z</when>
+          <when>2026-02-09T08:50:39Z</when>
+          <when>2026-02-09T08:50:54Z</when>
+          <when>2026-02-09T08:51:07Z</when>
+          <when>2026-02-09T08:51:12Z</when>
+          <when>2026-02-09T08:52:18Z</when>
+          <when>2026-02-09T08:52:48Z</when>
+          <when>2026-02-09T08:52:56Z</when>
+          <when>2026-02-09T08:53:09Z</when>
+          <when>2026-02-09T08:53:26Z</when>
+          <when>2026-02-09T08:54:06Z</when>
+          <when>2026-02-09T08:54:16Z</when>
+          <when>2026-02-09T08:54:24Z</when>
+          <when>2026-02-09T08:55:04Z</when>
+          <when>2026-02-09T08:55:24Z</when>
+          <when>2026-02-09T08:55:35Z</when>
+          <when>2026-02-09T08:55:41Z</when>
+          <when>2026-02-09T08:55:58Z</when>
+          <when>2026-02-09T08:56:10Z</when>
+          <when>2026-02-09T08:56:14Z</when>
+          <when>2026-02-09T08:56:24Z</when>
+          <when>2026-02-09T08:56:36Z</when>
+          <when>2026-02-09T08:56:44Z</when>
+          <when>2026-02-09T08:56:50Z</when>
+          <when>2026-02-09T08:57:00Z</when>
+          <when>2026-02-09T08:57:08Z</when>
+          <when>2026-02-09T08:57:18Z</when>
+          <when>2026-02-09T08:57:26Z</when>
+          <when>2026-02-09T08:57:33Z</when>
+          <when>2026-02-09T08:57:40Z</when>
+          <when>2026-02-09T08:57:46Z</when>
+          <when>2026-02-09T08:57:56Z</when>
+          <when>2026-02-09T08:58:06Z</when>
+          <when>2026-02-09T08:58:18Z</when>
+          <when>2026-02-09T08:58:28Z</when>
+          <when>2026-02-09T08:58:36Z</when>
+          <when>2026-02-09T08:58:52Z</when>
+          <when>2026-02-09T08:59:00Z</when>
+          <when>2026-02-09T08:59:16Z</when>
+          <when>2026-02-09T08:59:22Z</when>
+          <when>2026-02-09T09:00:02Z</when>
+          <when>2026-02-09T09:00:34Z</when>
+          <when>2026-02-09T09:00:48Z</when>
+          <when>2026-02-09T09:01:06Z</when>
+          <when>2026-02-09T09:01:30Z</when>
+          <when>2026-02-09T09:01:48Z</when>
+          <when>2026-02-09T09:01:54Z</when>
+          <when>2026-02-09T09:02:12Z</when>
+          <when>2026-02-09T09:02:32Z</when>
+          <when>2026-02-09T09:02:52Z</when>
+          <when>2026-02-09T09:03:12Z</when>
+          <when>2026-02-09T09:03:23Z</when>
+          <when>2026-02-09T09:03:52Z</when>
+          <when>2026-02-09T09:05:14Z</when>
+          <when>2026-02-09T09:05:26Z</when>
+          <when>2026-02-09T09:16:02Z</when>
+          <when>2026-02-09T09:16:10Z</when>
+          <when>2026-02-09T09:16:19Z</when>
+          <when>2026-02-09T09:16:32Z</when>
+          <when>2026-02-09T09:16:41Z</when>
+          <when>2026-02-09T09:16:48Z</when>
+          <when>2026-02-09T09:17:08Z</when>
+          <when>2026-02-09T09:17:21Z</when>
+          <when>2026-02-09T09:17:30Z</when>
+          <when>2026-02-09T09:17:39Z</when>
+          <when>2026-02-09T09:17:43Z</when>
+          <when>2026-02-09T09:19:10Z</when>
+          <when>2026-02-09T09:19:40Z</when>
+          <when>2026-02-09T09:19:53Z</when>
+          <when>2026-02-09T09:20:10Z</when>
+          <when>2026-02-09T09:20:34Z</when>
+          <when>2026-02-09T09:20:41Z</when>
+          <when>2026-02-09T09:20:57Z</when>
+          <when>2026-02-09T09:21:04Z</when>
+          <when>2026-02-09T09:21:13Z</when>
+          <when>2026-02-09T09:21:20Z</when>
+          <when>2026-02-09T09:21:27Z</when>
+          <when>2026-02-09T09:21:42Z</when>
+          <when>2026-02-09T09:21:51Z</when>
+          <when>2026-02-09T09:21:58Z</when>
+          <when>2026-02-09T09:22:09Z</when>
+          <when>2026-02-09T09:22:14Z</when>
+          <when>2026-02-09T09:22:19Z</when>
+          <when>2026-02-09T09:22:27Z</when>
+          <when>2026-02-09T09:22:36Z</when>
+          <when>2026-02-09T09:22:40Z</when>
+          <when>2026-02-09T09:22:56Z</when>
+          <when>2026-02-09T09:23:05Z</when>
+          <when>2026-02-09T09:23:12Z</when>
+          <when>2026-02-09T09:23:21Z</when>
+          <when>2026-02-09T09:23:28Z</when>
+          <when>2026-02-09T09:23:39Z</when>
+          <when>2026-02-09T09:23:49Z</when>
+          <when>2026-02-09T09:23:57Z</when>
+          <when>2026-02-09T09:24:00Z</when>
+          <when>2026-02-09T09:24:14Z</when>
+          <when>2026-02-09T09:25:48Z</when>
+          <when>2026-02-09T09:26:00Z</when>
+          <when>2026-02-09T09:26:08Z</when>
+          <when>2026-02-09T09:26:14Z</when>
+          <when>2026-02-09T09:26:24Z</when>
+          <when>2026-02-09T09:26:36Z</when>
+          <when>2026-02-09T09:26:42Z</when>
+          <when>2026-02-09T09:26:48Z</when>
+          <when>2026-02-09T09:26:59Z</when>
+          <when>2026-02-09T09:27:09Z</when>
+          <when>2026-02-09T09:27:12Z</when>
+          <when>2026-02-09T09:27:17Z</when>
+          <when>2026-02-09T09:27:34Z</when>
+          <when>2026-02-09T09:27:56Z</when>
+          <when>2026-02-09T09:28:13Z</when>
+          <when>2026-02-09T09:28:22Z</when>
+          <when>2026-02-09T09:28:32Z</when>
+          <when>2026-02-09T09:28:45Z</when>
+          <when>2026-02-09T09:28:56Z</when>
+          <when>2026-02-09T09:29:04Z</when>
+          <when>2026-02-09T09:29:13Z</when>
+          <when>2026-02-09T09:29:18Z</when>
+          <when>2026-02-09T09:29:26Z</when>
+          <when>2026-02-09T09:29:36Z</when>
+          <when>2026-02-09T09:29:51Z</when>
+          <when>2026-02-09T09:29:58Z</when>
+          <when>2026-02-09T09:30:12Z</when>
+          <when>2026-02-09T09:30:18Z</when>
+          <when>2026-02-09T09:30:23Z</when>
+          <when>2026-02-09T09:30:30Z</when>
+          <when>2026-02-09T09:30:43Z</when>
+          <when>2026-02-09T09:30:53Z</when>
+          <when>2026-02-09T09:31:10Z</when>
+          <when>2026-02-09T09:31:18Z</when>
+          <when>2026-02-09T09:31:25Z</when>
+          <when>2026-02-09T09:31:40Z</when>
+          <when>2026-02-09T09:31:56Z</when>
+          <when>2026-02-09T09:32:06Z</when>
+          <when>2026-02-09T09:32:12Z</when>
+          <when>2026-02-09T09:32:48Z</when>
+          <when>2026-02-09T09:32:59Z</when>
+          <when>2026-02-09T09:33:09Z</when>
+          <when>2026-02-09T09:33:16Z</when>
+          <when>2026-02-09T09:33:23Z</when>
+          <when>2026-02-09T09:33:51Z</when>
+          <when>2026-02-09T09:33:59Z</when>
+          <when>2026-02-09T09:34:15Z</when>
+          <when>2026-02-09T09:34:22Z</when>
+          <when>2026-02-09T09:34:40Z</when>
+          <when>2026-02-09T09:34:52Z</when>
+          <when>2026-02-09T09:36:54Z</when>
+          <when>2026-02-09T09:37:50Z</when>
+          <when>2026-02-09T09:38:10Z</when>
+          <when>2026-02-09T09:38:22Z</when>
+          <when>2026-02-09T09:38:36Z</when>
+          <when>2026-02-09T09:39:26Z</when>
+          <when>2026-02-09T09:39:52Z</when>
+          <when>2026-02-09T09:40:04Z</when>
+          <when>2026-02-09T09:40:32Z</when>
+          <when>2026-02-09T09:40:50Z</when>
+          <when>2026-02-09T09:40:56Z</when>
+          <when>2026-02-09T09:41:34Z</when>
+          <when>2026-02-09T09:41:42Z</when>
+          <when>2026-02-09T09:42:02Z</when>
+          <when>2026-02-09T09:42:38Z</when>
+          <when>2026-02-09T09:42:56Z</when>
+          <when>2026-02-09T09:43:10Z</when>
+          <when>2026-02-09T09:43:24Z</when>
+          <when>2026-02-09T09:43:42Z</when>
+          <when>2026-02-09T09:44:03Z</when>
+          <when>2026-02-09T09:44:14Z</when>
+          <when>2026-02-09T09:44:23Z</when>
+          <when>2026-02-09T09:44:31Z</when>
+          <when>2026-02-09T09:44:43Z</when>
+          <when>2026-02-09T09:44:51Z</when>
+          <when>2026-02-09T09:45:09Z</when>
+          <when>2026-02-09T09:45:34Z</when>
+          <when>2026-02-09T09:46:18Z</when>
+          <when>2026-02-09T09:46:26Z</when>
+          <when>2026-02-09T09:46:38Z</when>
+          <when>2026-02-09T09:46:44Z</when>
+          <when>2026-02-09T09:46:52Z</when>
+          <when>2026-02-09T09:46:56Z</when>
+          <when>2026-02-09T09:47:04Z</when>
+          <when>2026-02-09T09:47:19Z</when>
+          <when>2026-02-09T09:47:29Z</when>
+          <when>2026-02-09T09:47:34Z</when>
+          <when>2026-02-09T09:47:40Z</when>
+          <when>2026-02-09T09:47:54Z</when>
+          <when>2026-02-09T09:48:04Z</when>
+          <when>2026-02-09T09:48:16Z</when>
+          <when>2026-02-09T09:48:24Z</when>
+          <when>2026-02-09T09:48:33Z</when>
+          <when>2026-02-09T09:48:42Z</when>
+          <when>2026-02-09T09:48:56Z</when>
+          <when>2026-02-09T09:49:20Z</when>
+          <when>2026-02-09T09:49:32Z</when>
+          <when>2026-02-09T09:49:50Z</when>
+          <when>2026-02-09T09:49:56Z</when>
+          <when>2026-02-09T09:50:02Z</when>
+          <when>2026-02-09T09:50:16Z</when>
+          <when>2026-02-09T09:50:38Z</when>
+          <when>2026-02-09T09:50:57Z</when>
+          <when>2026-02-09T09:51:04Z</when>
+          <when>2026-02-09T09:51:20Z</when>
+          <when>2026-02-09T09:51:28Z</when>
+          <when>2026-02-09T09:51:33Z</when>
+          <when>2026-02-09T09:51:38Z</when>
+          <when>2026-02-09T09:51:45Z</when>
+          <when>2026-02-09T09:52:02Z</when>
+          <when>2026-02-09T09:52:08Z</when>
+          <when>2026-02-09T09:52:12Z</when>
+          <when>2026-02-09T09:52:20Z</when>
+          <when>2026-02-09T09:52:36Z</when>
+          <when>2026-02-09T09:52:50Z</when>
+          <when>2026-02-09T09:53:00Z</when>
+          <when>2026-02-09T09:53:16Z</when>
+          <when>2026-02-09T09:53:34Z</when>
+          <when>2026-02-09T09:53:38Z</when>
+          <when>2026-02-09T09:53:44Z</when>
+          <when>2026-02-09T09:53:54Z</when>
+          <when>2026-02-09T09:54:00Z</when>
+          <when>2026-02-09T09:54:30Z</when>
+          <when>2026-02-09T09:54:58Z</when>
+          <when>2026-02-09T09:55:08Z</when>
+          <when>2026-02-09T09:55:14Z</when>
+          <when>2026-02-09T09:55:28Z</when>
+          <when>2026-02-09T09:55:36Z</when>
+          <when>2026-02-09T09:55:46Z</when>
+          <when>2026-02-09T09:56:11Z</when>
+          <when>2026-02-09T09:56:16Z</when>
+          <when>2026-02-09T09:56:22Z</when>
+          <when>2026-02-09T09:56:34Z</when>
+          <when>2026-02-09T09:56:42Z</when>
+          <when>2026-02-09T09:56:48Z</when>
+          <when>2026-02-09T09:57:00Z</when>
+          <when>2026-02-09T09:57:14Z</when>
+          <when>2026-02-09T09:57:23Z</when>
+          <when>2026-02-09T09:57:30Z</when>
+          <when>2026-02-09T09:57:37Z</when>
+          <when>2026-02-09T09:58:12Z</when>
+          <when>2026-02-09T09:58:23Z</when>
+          <when>2026-02-09T09:58:30Z</when>
+          <when>2026-02-09T09:58:41Z</when>
+          <when>2026-02-09T09:58:43Z</when>
+          <when>2026-02-09T09:59:10Z</when>
+          <when>2026-02-09T09:59:32Z</when>
+          <when>2026-02-09T09:59:54Z</when>
+          <when>2026-02-09T10:00:02Z</when>
+          <when>2026-02-09T10:00:10Z</when>
+          <when>2026-02-09T10:00:52Z</when>
+          <when>2026-02-09T10:01:02Z</when>
+          <when>2026-02-09T10:01:09Z</when>
+          <when>2026-02-09T10:01:18Z</when>
+          <when>2026-02-09T10:01:27Z</when>
+          <when>2026-02-09T10:01:40Z</when>
+          <when>2026-02-09T10:01:50Z</when>
+          <when>2026-02-09T10:02:07Z</when>
+          <when>2026-02-09T10:02:16Z</when>
+          <when>2026-02-09T10:02:26Z</when>
+          <when>2026-02-09T10:02:36Z</when>
+          <when>2026-02-09T10:02:50Z</when>
+          <when>2026-02-09T10:03:04Z</when>
+          <when>2026-02-09T10:03:12Z</when>
+          <when>2026-02-09T10:03:22Z</when>
+          <when>2026-02-09T10:03:30Z</when>
+          <when>2026-02-09T10:03:38Z</when>
+          <when>2026-02-09T10:03:49Z</when>
+          <when>2026-02-09T10:04:01Z</when>
+          <when>2026-02-09T10:04:28Z</when>
+          <when>2026-02-09T10:04:34Z</when>
+          <when>2026-02-09T10:04:58Z</when>
+          <when>2026-02-09T10:05:16Z</when>
+          <when>2026-02-09T10:05:32Z</when>
+          <when>2026-02-09T10:05:40Z</when>
+          <when>2026-02-09T10:06:28Z</when>
+          <when>2026-02-09T10:06:36Z</when>
+          <when>2026-02-09T10:06:54Z</when>
+          <when>2026-02-09T10:06:58Z</when>
+          <when>2026-02-09T10:07:18Z</when>
+          <when>2026-02-09T10:08:34Z</when>
+          <when>2026-02-09T10:08:40Z</when>
+          <when>2026-02-09T10:08:48Z</when>
+          <when>2026-02-09T10:09:06Z</when>
+          <when>2026-02-09T10:10:08Z</when>
+          <ExtendedData>
+            <Data name="GxTrackExtendedData">
+              <value>0.1137492,3.0;0.5500985,3.0;0.4304873,3.0;0.5953141,3.0;0.5973611,3.0775468;0.38698366,3.0;0.6300773,4.692744;0.5246048,4.8495493;0.1370863,3.3610504;0.47436246,3.8232691;0.4215184,3.2761734;1.1299546,4.7;0.0,4.253243;0.56644994,3.1159236;0.4824662,3.0;0.6070874,3.4678416;0.82382387,3.921882;0.93737334,4.184554;0.811658,4.42825;0.5201335,20.0;0.39847,4.9;0.4864557,4.7;0.0,4.7980285;0.967333,4.7;0.7557851,3.9629729;0.9686063,3.8555717;0.9014996,20.0;0.6650038,19.982407;0.20938566,5.792038;0.5427926,6.4395494;0.0,4.9;0.75475836,4.7;0.4372538,4.7;0.983271,4.7;0.7757721,14.506632;0.5319833,4.7;0.7855841,9.090446;1.1020083,20.0;1.3981266,16.648817;1.0732871,4.9;1.2689711,20.0;1.2761906,4.9;1.0962251,10.702047;0.6749815,4.6005607;0.5986771,3.7439911;1.2004888,13.819027;1.2321706,4.9;0.8712605,10.291224;1.0006897,5.53493;0.74487054,3.8111813;0.9090477,4.7;1.0359873,4.7;0.9330038,4.9;0.6178506,20.0;0.7585401,20.0;0.8822221,20.0;0.9020215,7.2055893;1.4629941,20.0;1.5613725,20.0;1.7737224,20.0;1.3121381,5.6361837;0.8871586,4.9;0.6129019,7.516821;0.80830365,4.7;0.28878558,6.8384037;1.0066258,7.485054;1.0117525,6.9195766;0.34782457,4.9;0.8371226,5.4052773;0.8695476,5.315118;0.4968001,8.531153;0.46619037,5.4298944;0.31375408,5.124714;0.85842323,5.019066;0.54562914,20.0;0.57898015,4.7;0.83800024,7.6438236;0.9448733,4.7;0.3560043,10.464953;0.88775814,9.860694;0.3382982,20.0;0.97864604,20.0;1.3210133,4.9;0.4229385,7.705117;0.52153736,4.7;0.6594902,4.7;0.569109,4.7;0.3466313,4.9;0.51307166,4.7;0.430106,4.7;0.13776264,5.454953;0.25230414,4.7;0.24618706,4.7;0.3747944,4.7;0.6532747,4.7;1.0013355,4.7;0.5939064,14.856876;0.5346644,4.7;0.67239064,4.384333;0.83664757,16.97115;0.75349504,4.7;0.6185004,4.1203146;0.9813208,4.7;0.68843544,7.2092905;0.7552309,4.9;0.9148443,7.9939537;0.8314732,10.098064;0.35846955,19.510347;0.3933788,4.9;0.8901171,5.3922405;0.8615636,8.3612995;0.7855589,5.8844805;0.9372503,4.7;0.747047,5.780978;1.0685159,5.9937544;0.18572849,7.4617386;0.5817118,8.808113;0.18349683,4.7;0.90244716,8.486202;0.31204107,4.7;0.6049264,4.7;0.6997329,4.7;0.26890218,4.7;0.5473359,4.9;0.45432788,7.120105;0.24754314,5.5277176;0.26326928,4.7;1.2758307,4.555901;0.823392,20.0;0.79441947,5.262491;1.2491745,9.865768;1.2713889,9.829353;0.8322326,4.7;0.55568725,4.9;0.47141322,8.643605;0.64808214,4.7;0.63751584,4.7;0.55434227,13.335699;0.111074425,4.7;0.6534009,9.757779;1.0140651,4.7;0.0,4.9;0.43670738,4.7;0.6537505,4.7;0.81466466,14.13553;0.8308678,14.922949;1.0290754,13.198223;0.65438443,20.0;0.7232186,7.7116013;1.0435462,20.0;1.3017673,20.0;1.2200396,20.0;1.0844868,4.7;0.9288159,4.7;1.3784149,20.0;1.1002854,20.0;1.0548153,20.0;1.1639539,20.0;0.5675823,20.0;1.3692955,4.7;1.2293257,20.0;1.1470549,20.0;0.971692,4.7;0.9398701,4.7;1.3501416,18.92059;1.2922522,8.304379;0.71886426,4.7;0.7505282,6.0527563;1.3191625,6.511776;0.0,4.9;0.48994046,4.9;0.9026261,4.7;0.91059136,4.7;0.4093421,4.7;1.0526929,4.7;0.0,4.9;1.0059242,3.253725;0.0,3.6265028;0.0,3.9394276;0.43139407,3.6995773;1.7712804,4.8119106;0.0,3.6096716;1.0019449,3.0;0.0,3.0;0.56539655,3.0;1.0478952,3.0;1.2709914,4.7;1.486388,3.0;0.90179473,20.0;0.39210021,4.9;0.928407,4.7;0.3631532,4.5533156;1.6765307,4.7;0.99313146,20.0;0.48350364,4.9;0.5819655,3.0;1.3599452,3.0392816;0.0,4.2700696;1.1881487,4.7638793;0.64107424,8.155271;0.73649305,10.862454;0.93425095,11.932247;0.86595565,7.3163605;0.6315591,11.522402;0.8394377,4.7;0.8667981,11.201462;1.0922879,6.4956646;0.6673558,4.7;0.8896558,4.7;0.7401321,4.7;1.3816806,20.0;1.7798225,9.685667;1.4978743,4.7;1.631925,20.0;1.5782603,9.685634;1.1540207,4.693659;0.8003313,4.7;0.5411866,4.7;0.74055064,6.7410946;1.1204888,10.887317;2.054699,12.941181;1.6989394,12.062851;1.50924,17.953949;1.5933274,6.8465233;0.0,4.9;1.1205013,4.7;0.9453834,10.345087;0.8537751,6.9641676;0.84941065,12.000179;0.7119771,6.6923685;0.9486443,4.7;1.212262,6.7548904;1.0088793,20.0;0.8601129,20.0;1.4163538,20.0;-0.24365056,20.0;0.5177583,4.7;0.653016,8.091731;0.64998734,4.7;0.9154993,10.997073;0.5688685,4.9;0.87319505,15.343824;0.72622293,4.7;0.7582224,4.7;1.1381581,11.814079;1.2731974,14.317566;0.75766057,13.433361;0.52332246,11.441168;0.65414643,5.803728;1.9857252,4.9793496;1.9656812,4.7;1.4524664,11.160715;1.0809852,8.049377;1.3772417,9.047102;1.2100831,15.345533;2.0056124,4.7;0.8152831,4.442275;1.2615386,4.7;0.4967424,15.761662;0.80216724,5.2059517;0.70762724,12.222248;0.5154542,6.59346;1.0694344,6.634265;0.48577946,4.7;1.0561719,4.7;0.87068594,12.9595375;0.81947887,9.533699;1.2791526,20.0;1.3264676,19.714334;1.2693492,4.9;1.185296,12.395039;0.79118645,13.188395;0.74644095,13.407215;0.5832958,4.7;0.49712512,4.7;0.3898019,4.7;0.44941592,4.9;0.48776683,4.7;0.628771,4.7;0.6411178,6.17068;0.9294013,4.7;0.79320604,4.7;0.6209671,4.7;0.9402078,4.7;0.79325414,4.7;0.20914946,4.9;1.086194,4.7;0.0,4.9;0.0,4.9;0.35886088,4.7;0.48325652,4.7;0.80366105,4.7;0.60331786,4.7;0.5982492,4.7;0.789987,5.3202715;0.54416126,4.7;0.40071002,20.0;0.8122955,4.9;1.0132539,6.412138;0.30285603,6.8828173;0.37707475,4.9;0.45688713,4.9;0.6024541,4.7;0.4773054,7.1759863;0.28924474,8.702635;0.9268337,9.111148;0.7599238,20.0;0.3823831,4.9;0.86290145,11.212519;1.008352,4.9;0.7062155,11.462795;0.5338573,11.470217;0.23817208,9.740066;0.56157607,8.7487335;0.5347187,11.731321;0.7298525,8.8012295;0.90635586,7.7153454;0.55209965,20.0;0.70532334,20.0;0.29986054,4.9;0.42638108,10.304122;0.46350336,13.596308;0.51926315,11.438688;0.45419118,9.329168;0.0,4.9;0.61700886,4.9;0.73153085,7.1934958;0.5971182,4.9;0.3913545,4.9;0.9724426,4.9;0.36753628,20.0;0.8655492,5.6014147;0.8562207,4.7;1.5178748,5.49879;1.3806432,15.053799;0.69975036,12.409229;0.4624019,14.933624;0.88577116,10.586939;0.56912285,9.345594;0.20375806,7.828619;0.27702853,6.3726177;0.72208005,10.1714735;0.22894223,6.3166857;0.17717293,7.9250183;0.25968692,4.9;0.8749963,4.9;0.5243351,7.9024134;0.12639193,6.270031;0.29431596,4.7;0.92675227,5.744051;0.8147742,4.7;0.86847025,5.2122784;0.85738474,15.760365;1.0417714,12.523033;0.8355342,12.603914;0.6276288,15.407902;0.7553739,4.7;1.2985573,20.0;0.71200883,20.0;0.6326001,9.192236;0.8719536,4.7;0.49328643,20.0;0.83519787,16.006012;0.5133503,15.799047;0.53466946,4.9;0.7561735,4.7;0.7144311,4.9;0.909441,12.088661;0.8190387,19.441946;1.1706672,4.9;0.7556351,4.7;0.74438715,4.7;0.95651716,4.7;0.53916585,4.7;0.6514795,5.5885973;0.0,4.9;1.2757026,4.7;1.5197366,4.7;0.88981086,14.124416;0.9516853,12.273903;0.4019045,5.4250336;1.1752155,4.7;0.87834775,15.111689;0.6144663,4.9;1.0891148,4.7;1.022236,4.7;0.7158116,5.1926193;0.44296014,5.9866858;1.1978176,5.135397;0.15496126,15.997799;0.89783543,10.731728;0.94938594,10.745784;0.8611937,7.317236;0.9556761,8.466288;0.7358518,6.8996916;0.84745973,6.6434984;0.7110033,4.7;0.6357806,4.7;0.5485231,7.7887516;0.41050562,6.275564;1.5761095,4.7;0.23256207,10.957561;0.60397685,17.237518;0.3544873,4.9;0.89956045,4.7;1.5243535,4.4441466;1.4338741,3.684665;1.148961,4.7;0.0,3.1310456;0.0,3.1310456;</value>
+            </Data>
+            <Data name="PauseTimes">
+              <value>1770631808000:pause</value>
+            </Data>
+          </ExtendedData>
+        </gx:Track>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

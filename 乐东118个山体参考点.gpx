@@ -1,0 +1,833 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="Ledong hiking index" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>乐东山岭 · 118 个地名点</name>
+    <desc>高德地名近似转 WGS84，海拔取自数字地表模型。仅为参考点，不是登山口，也不表示可进入。 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</desc>
+  </metadata>
+  <wpt lat="18.7584601" lon="109.1353409">
+    <ele>306.0</ele>
+    <name>001 活罗多</name>
+    <desc>高德 B0AF2000KI。地表模型约 306 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000KI" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7474704" lon="109.1205807">
+    <ele>283.0</ele>
+    <name>002 插旗岭</name>
+    <desc>高德 B0AF2000NF。地表模型约 283 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000NF" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7660590" lon="109.1161174">
+    <ele>258.0</ele>
+    <name>003 毫弄</name>
+    <desc>高德 B0AF2000JD。地表模型约 258 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000JD" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7067259" lon="109.1998861">
+    <ele>379.0</ele>
+    <name>004 毫豆培</name>
+    <desc>高德 B0AF2000OG。地表模型约 379 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000OG" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7952396" lon="109.1210616">
+    <ele>460.0</ele>
+    <name>005 只偷</name>
+    <desc>高德 B0AF2000JT。地表模型约 460 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000JT" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8117669" lon="109.1917151">
+    <ele>498.0</ele>
+    <name>006 考应山</name>
+    <desc>高德 B0AF2000KL。地表模型约 498 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000KL" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6888009" lon="109.1853904">
+    <ele>389.0</ele>
+    <name>007 毫纳</name>
+    <desc>高德 B0AF2000OI。地表模型约 389 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000OI" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6817346" lon="109.2068648">
+    <ele>271.0</ele>
+    <name>008 毫站</name>
+    <desc>高德 B0AF2000OK。地表模型约 271 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000OK" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7198686" lon="109.0910557">
+    <ele>570.0</ele>
+    <name>009 毫来浪</name>
+    <desc>高德 B0AF2000NJ。地表模型约 570 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000NJ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6879055" lon="109.2232328">
+    <ele>311.0</ele>
+    <name>010 毫顺</name>
+    <desc>高德 B0AF2000OJ。地表模型约 311 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000OJ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8095078" lon="109.2339965">
+    <ele>232.0</ele>
+    <name>011 洪帽</name>
+    <desc>高德 B0AF2000KH。地表模型约 232 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000KH" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6884676" lon="109.2351402">
+    <ele>227.0</ele>
+    <name>012 毫轿</name>
+    <desc>高德 B0AF2000OH。地表模型约 227 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000OH" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8107658" lon="109.0905488">
+    <ele>311.0</ele>
+    <name>013 孔毛团</name>
+    <desc>高德 B0AF2000JF。地表模型约 311 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000JF" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6568058" lon="109.1486709">
+    <ele>247.0</ele>
+    <name>014 后友山</name>
+    <desc>高德 B0AF2000TF。地表模型约 247 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000TF" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8432197" lon="109.2229364">
+    <ele>1166.0</ele>
+    <name>015 只考岭</name>
+    <desc>高德 B0AF2000IH。地表模型约 1166 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000IH" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8600229" lon="109.1667116">
+    <ele>965.0</ele>
+    <name>016 火把盖</name>
+    <desc>高德 B0AF2000IE。地表模型约 965 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000IE" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8484422" lon="109.2218966">
+    <ele>1059.0</ele>
+    <name>017 殴雷</name>
+    <desc>高德 B0AF2000IG。地表模型约 1059 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000IG" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7903438" lon="109.2810324">
+    <ele>287.0</ele>
+    <name>018 方团岭</name>
+    <desc>高德 B0AF2000LH。地表模型约 287 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000LH" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8590968" lon="109.1237578">
+    <ele>1405.0</ele>
+    <name>019 毫雷</name>
+    <desc>高德 B0AF2000I5。地表模型约 1405 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I5" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8425728" lon="109.0933260">
+    <ele>451.0</ele>
+    <name>020 南考岭</name>
+    <desc>高德 B0AF2000I6。地表模型约 451 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I6" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6384094" lon="109.1989292">
+    <ele>364.0</ele>
+    <name>021 毫辟</name>
+    <desc>高德 B0AF2000T3。地表模型约 364 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000T3" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8693183" lon="109.1423736">
+    <ele>794.0</ele>
+    <name>022 活岭</name>
+    <desc>高德 B0AF2000ID。地表模型约 794 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000ID" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8650193" lon="109.2254716">
+    <ele>996.0</ele>
+    <name>023 白吉</name>
+    <desc>高德 B0AF2000I9。地表模型约 996 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I9" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6279545" lon="109.1436804">
+    <ele>295.0</ele>
+    <name>024 百漫山</name>
+    <desc>高德 B0AF2000SI。地表模型约 295 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000SI" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7313144" lon="109.0351972">
+    <ele>268.0</ele>
+    <name>025 大尖岭</name>
+    <desc>高德 B0AF2000NG。地表模型约 268 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000NG" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6410589" lon="109.2398564">
+    <ele>529.0</ele>
+    <name>026 斗丁山</name>
+    <desc>高德 B0AF2000SZ。地表模型约 529 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000SZ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7165082" lon="109.0378116">
+    <ele>243.0</ele>
+    <name>027 豆便岭</name>
+    <desc>高德 B0AF2000NH。地表模型约 243 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000NH" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8761512" lon="109.2117612">
+    <ele>1169.0</ele>
+    <name>028 单峰岭</name>
+    <desc>高德 B0AF2000IA。地表模型约 1169 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000IA" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6809417" lon="109.2877089">
+    <ele>624.0</ele>
+    <name>029 卡塔</name>
+    <desc>高德 B0AF2000PR。地表模型约 624 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000PR" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7290408" lon="109.3091325">
+    <ele>487.0</ele>
+    <name>030 赶英</name>
+    <desc>高德 B0AF2000PN。地表模型约 487 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000PN" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7618104" lon="109.0239617">
+    <ele>789.0</ele>
+    <name>031 三盆岭</name>
+    <desc>高德 B0AF2000JN。地表模型约 789 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000JN" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6559605" lon="109.0606915">
+    <ele>388.0</ele>
+    <name>032 崇高岭</name>
+    <desc>高德 B0AF2000RY。地表模型约 388 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RY" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6101612" lon="109.1628769">
+    <ele>207.0</ele>
+    <name>033 侯沟水</name>
+    <desc>高德 B0AF2000T7。地表模型约 207 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000T7" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6219182" lon="109.0954818">
+    <ele>317.0</ele>
+    <name>034 光头岭</name>
+    <desc>高德 B0AF2000S2。地表模型约 317 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000S2" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6046121" lon="109.1831863">
+    <ele>420.0</ele>
+    <name>035 南进</name>
+    <desc>高德 B0AF2000TM。地表模型约 420 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000TM" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6926491" lon="109.0260616">
+    <ele>570.0</ele>
+    <name>036 志冲岭</name>
+    <desc>高德 B0AF2000NX。地表模型约 570 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000NX" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8999086" lon="109.1354873">
+    <ele>1655.0</ele>
+    <name>037 猴狝岭</name>
+    <desc>高德 B0L6OSCA5D。地表模型约 1655 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0L6OSCA5D" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6066520" lon="109.2159541">
+    <ele>542.0</ele>
+    <name>038 野来山</name>
+    <desc>高德 B0AF2000U4。地表模型约 542 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000U4" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8778414" lon="109.2599562">
+    <ele>777.0</ele>
+    <name>039 窝吉毫</name>
+    <desc>高德 B0AF2000J5。地表模型约 777 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000J5" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6013173" lon="109.2001033">
+    <ele>365.0</ele>
+    <name>040 潘柴走</name>
+    <desc>高德 B0AF2000TP。地表模型约 365 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000TP" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6680588" lon="109.3110101">
+    <ele>624.0</ele>
+    <name>041 好良岭</name>
+    <desc>高德 B0AF2000PP。地表模型约 624 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000PP" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8910586" lon="109.2617869">
+    <ele>889.0</ele>
+    <name>042 南老岭</name>
+    <desc>高德 B0AF2000IV。地表模型约 889 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000IV" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5869504" lon="109.1568427">
+    <ele>330.0</ele>
+    <name>043 好南努</name>
+    <desc>高德 B0AF2000T6。地表模型约 330 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000T6" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5993670" lon="109.2443934">
+    <ele>647.0</ele>
+    <name>044 毫子门</name>
+    <desc>高德 B0AF2000T4。地表模型约 647 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000T4" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6002722" lon="109.0899424">
+    <ele>188.0</ele>
+    <name>045 青岭子</name>
+    <desc>高德 B0AF2000S9。地表模型约 188 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000S9" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8189247" lon="109.3341580">
+    <ele>606.0</ele>
+    <name>046 好隆</name>
+    <desc>高德 B0AF2000LN。地表模型约 606 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000LN" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5899466" lon="109.1127262">
+    <ele>407.0</ele>
+    <name>047 乌鸦岭</name>
+    <desc>高德 B0AF2000SD。地表模型约 407 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000SD" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7696862" lon="108.9905685">
+    <ele>870.0</ele>
+    <name>048 飞凤岭</name>
+    <desc>高德 B0AF2000I7。地表模型约 870 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I7" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7742605" lon="109.3476783">
+    <ele>728.0</ele>
+    <name>049 跑扣岭</name>
+    <desc>高德 B0AF2000LU。地表模型约 728 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000LU" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5986198" lon="109.2563453">
+    <ele>509.0</ele>
+    <name>050 毫岸</name>
+    <desc>高德 B0AF2000V1。地表模型约 509 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000V1" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7180618" lon="108.9855384">
+    <ele>930.0</ele>
+    <name>051 脚岭</name>
+    <desc>高德 B0AF2000N6。地表模型约 930 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000N6" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7070306" lon="108.9873672">
+    <ele>955.0</ele>
+    <name>052 浮肉岭</name>
+    <desc>高德 B0AF2000N5。地表模型约 955 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000N5" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7035511" lon="109.3563627">
+    <ele>1225.0</ele>
+    <name>053 哥分岭</name>
+    <desc>高德 B0AF2000PO。地表模型约 1225 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000PO" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6977610" lon="108.9814392">
+    <ele>876.0</ele>
+    <name>054 银磨岭</name>
+    <desc>高德 B0AF2000NB。地表模型约 876 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000NB" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.8299197" lon="109.3514133">
+    <ele>319.0</ele>
+    <name>055 七连大山</name>
+    <desc>高德 B0FFF2YJJW。地表模型约 319 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0FFF2YJJW" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9062137" lon="109.2863936">
+    <ele>790.0</ele>
+    <name>056 岭家岭</name>
+    <desc>高德 B0AF2000IQ。地表模型约 790 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000IQ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9039249" lon="109.3001723">
+    <ele>731.0</ele>
+    <name>057 田盖岭</name>
+    <desc>高德 B0AF2000J2。地表模型约 731 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000J2" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6438990" lon="108.9963388">
+    <ele>529.0</ele>
+    <name>058 降旗岭</name>
+    <desc>高德 B0AF2000RJ。地表模型约 529 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RJ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5912978" lon="109.2887092">
+    <ele>454.0</ele>
+    <name>059 什乐</name>
+    <desc>高德 B0AF2002TJ。地表模型约 454 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2002TJ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9231487" lon="109.2826743">
+    <ele>1125.0</ele>
+    <name>060 贤定</name>
+    <desc>高德 B0AF2000I2。地表模型约 1125 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I2" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5678990" lon="109.2662324">
+    <ele>230.0</ele>
+    <name>061 毫乐</name>
+    <desc>高德 B0AF20013H。地表模型约 230 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20013H" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6361430" lon="109.3497732">
+    <ele>437.0</ele>
+    <name>062 好八乐</name>
+    <desc>高德 B0AF2000V2。地表模型约 437 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000V2" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9038115" lon="109.3174815">
+    <ele>751.0</ele>
+    <name>063 牙龙岭</name>
+    <desc>高德 B0AF2000J7。地表模型约 751 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000J7" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5714015" lon="109.0589007">
+    <ele>198.0</ele>
+    <name>064 坳郎</name>
+    <desc>高德 B0AF2000Z8。地表模型约 198 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000Z8" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6961055" lon="108.9573105">
+    <ele>780.0</ele>
+    <name>065 牙湾岭</name>
+    <desc>高德 B0AF2000NA。地表模型约 780 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000NA" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6655365" lon="108.9670204">
+    <ele>523.0</ele>
+    <name>066 弯岭</name>
+    <desc>高德 B0AF2000RP。地表模型约 523 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RP" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5379140" lon="109.1854305">
+    <ele>752.0</ele>
+    <name>067 毫新牙</name>
+    <desc>高德 B0AF20012S。地表模型约 752 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20012S" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5371843" lon="109.1638777">
+    <ele>789.0</ele>
+    <name>068 毫水</name>
+    <desc>高德 B0AF20012R。地表模型约 789 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20012R" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9277566" lon="109.2996792">
+    <ele>898.0</ele>
+    <name>069 蜂岭</name>
+    <desc>高德 B0AF2000I0。地表模型约 898 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I0" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5785611" lon="109.0317327">
+    <ele>134.0</ele>
+    <name>070 毫仲</name>
+    <desc>高德 B0AF2000ZS。地表模型约 134 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000ZS" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9093158" lon="109.3266180">
+    <ele>629.0</ele>
+    <name>071 砍树岭</name>
+    <desc>高德 B0AF2000IM。地表模型约 629 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000IM" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6650377" lon="108.9554015">
+    <ele>435.0</ele>
+    <name>072 吊丁岭</name>
+    <desc>高德 B0AF2000RF。地表模型约 435 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RF" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5314315" lon="109.1337502">
+    <ele>670.0</ele>
+    <name>073 福报岭</name>
+    <desc>高德 B0AF20012Q。地表模型约 670 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20012Q" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7336892" lon="108.9331336">
+    <ele>959.0</ele>
+    <name>074 青岭</name>
+    <desc>高德 B0AF2000N8。地表模型约 959 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000N8" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6147427" lon="109.3578310">
+    <ele>460.0</ele>
+    <name>075 巴灯</name>
+    <desc>高德 B0AF2000UD。地表模型约 460 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000UD" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6423659" lon="108.9606128">
+    <ele>499.0</ele>
+    <name>076 长坡</name>
+    <desc>高德 B0AF2000RE。地表模型约 499 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RE" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5725322" lon="109.3247456">
+    <ele>754.0</ele>
+    <name>077 好新考</name>
+    <desc>高德 B0AF20013I。地表模型约 754 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20013I" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9400810" lon="109.3138983">
+    <ele>768.0</ele>
+    <name>078 出口山</name>
+    <desc>高德 B0AF2000HZ。地表模型约 768 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000HZ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5527320" lon="109.3091239">
+    <ele>706.0</ele>
+    <name>079 保国岭</name>
+    <desc>高德 B0AF20013B。地表模型约 706 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20013B" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9399275" lon="109.3253427">
+    <ele>740.0</ele>
+    <name>080 载天岭</name>
+    <desc>高德 B0AF2000I3。地表模型约 740 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I3" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7672838" lon="108.9168086">
+    <ele>770.0</ele>
+    <name>081 分水岭</name>
+    <desc>高德 B0AF2000I8。地表模型约 770 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I8" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5376942" lon="109.0542906">
+    <ele>334.0</ele>
+    <name>082 毫恋</name>
+    <desc>高德 B0AF2000ZQ。地表模型约 334 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000ZQ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6007393" lon="108.9716987">
+    <ele>562.0</ele>
+    <name>083 抱梅岭</name>
+    <desc>高德 B0AF2000RD。地表模型约 562 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RD" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6487507" lon="108.9393410">
+    <ele>752.0</ele>
+    <name>084 空哨</name>
+    <desc>高德 B0AF2000RK。地表模型约 752 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RK" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5186279" lon="109.0894876">
+    <ele>309.0</ele>
+    <name>085 毫德本</name>
+    <desc>高德 B0AF2000ZP。地表模型约 309 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000ZP" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5284470" lon="109.0548327">
+    <ele>333.0</ele>
+    <name>086 毫万</name>
+    <desc>高德 B0AF2000ZR。地表模型约 333 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000ZR" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.9524979" lon="109.3251087">
+    <ele>1023.0</ele>
+    <name>087 拉木</name>
+    <desc>高德 B0AF2000I1。地表模型约 1023 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000I1" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6486053" lon="108.9274500">
+    <ele>715.0</ele>
+    <name>088 南扁岭</name>
+    <desc>高德 B0AF2000RM。地表模型约 715 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RM" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5230591" lon="109.0387765">
+    <ele>431.0</ele>
+    <name>089 西郎岭</name>
+    <desc>高德 B0AF200102。地表模型约 431 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF200102" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5754866" lon="108.9598253">
+    <ele>420.0</ele>
+    <name>090 白面公</name>
+    <desc>高德 B0AF2000Y6。地表模型约 420 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000Y6" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6947259" lon="108.8910621">
+    <ele>1084.0</ele>
+    <name>091 大岭</name>
+    <desc>高德 B0AF2002TD。地表模型约 1084 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2002TD" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5164834" lon="109.0274410">
+    <ele>362.0</ele>
+    <name>092 白面公岭</name>
+    <desc>高德 B0AF2000Z9。地表模型约 362 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000Z9" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4788679" lon="109.1772317">
+    <ele>473.0</ele>
+    <name>093 公鸡岭</name>
+    <desc>高德 B0AF20014G。地表模型约 473 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20014G" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4762096" lon="109.1876044">
+    <ele>422.0</ele>
+    <name>094 当风岭</name>
+    <desc>高德 B0FFGBD2PI。地表模型约 422 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0FFGBD2PI" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6569204" lon="108.8888627">
+    <ele>563.0</ele>
+    <name>095 翁岭</name>
+    <desc>高德 B0AF2000RQ。地表模型约 563 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RQ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7168703" lon="108.8714591">
+    <ele>1322.0</ele>
+    <name>096 尖峰岭</name>
+    <desc>高德 B0FFFDEXVJ。地表模型约 1322 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0FFFDEXVJ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4733650" lon="109.1048454">
+    <ele>457.0</ele>
+    <name>097 尖岭</name>
+    <desc>高德 B0AF200143。地表模型约 457 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF200143" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6197996" lon="108.9022121">
+    <ele>504.0</ele>
+    <name>098 风岭</name>
+    <desc>高德 B0AF2000RH。地表模型约 504 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RH" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5364036" lon="108.9646269">
+    <ele>50.0</ele>
+    <name>099 鱼打鼓</name>
+    <desc>高德 B0AF2000Z6。地表模型约 50 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000Z6" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4597487" lon="109.1016411">
+    <ele>650.0</ele>
+    <name>100 白石岭</name>
+    <desc>高德 B0AF2002TO。地表模型约 650 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2002TO" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6844201" lon="108.8562029">
+    <ele>757.0</ele>
+    <name>101 一字岭</name>
+    <desc>高德 B0AF2002TR。地表模型约 757 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2002TR" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7374014" lon="108.8405419">
+    <ele>952.0</ele>
+    <name>102 分界岭</name>
+    <desc>高德 B0AF2000MT。地表模型约 952 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000MT" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5984419" lon="108.8808295">
+    <ele>624.0</ele>
+    <name>103 抱隆尖</name>
+    <desc>高德 B0AF2000RB。地表模型约 624 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000RB" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6413510" lon="108.8579588">
+    <ele>697.0</ele>
+    <name>104 大岭</name>
+    <desc>高德 B0AF2002TF。地表模型约 697 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2002TF" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7436368" lon="108.8349534">
+    <ele>1335.0</ele>
+    <name>105 独岭</name>
+    <desc>高德 B0AF2000MS。地表模型约 1335 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000MS" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4673635" lon="109.0171137">
+    <ele>59.0</ele>
+    <name>106 横岭</name>
+    <desc>高德 B0AF200141。地表模型约 59 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF200141" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5700503" lon="108.8872014">
+    <ele>221.0</ele>
+    <name>107 峨背岭</name>
+    <desc>高德 B0AF2000YG。地表模型约 221 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000YG" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6731867" lon="108.8323777">
+    <ele>552.0</ele>
+    <name>108 常云坡</name>
+    <desc>高德 B0AF2000MQ。地表模型约 552 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000MQ" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4536146" lon="109.0210203">
+    <ele>87.0</ele>
+    <name>109 长岭</name>
+    <desc>高德 B0AF20013V。地表模型约 87 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20013V" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6614390" lon="108.8167288">
+    <ele>235.0</ele>
+    <name>110 白石岭</name>
+    <desc>高德 B0AF2002TE。地表模型约 235 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2002TE" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4491757" lon="108.9739428">
+    <ele>184.0</ele>
+    <name>111 大岭</name>
+    <desc>高德 B0AF2002TN。地表模型约 184 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2002TN" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.4486787" lon="108.9505877">
+    <ele>61.0</ele>
+    <name>112 龙虾岭</name>
+    <desc>高德 B0AF200123。地表模型约 61 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF200123" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7202117" lon="108.7699469">
+    <ele>731.0</ele>
+    <name>113 黑眉岭</name>
+    <desc>高德 B0AF2000MU。地表模型约 731 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000MU" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5869859" lon="108.7912045">
+    <ele>235.0</ele>
+    <name>114 卧龙岭</name>
+    <desc>高德 B0AF2000R7。地表模型约 235 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000R7" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.6885173" lon="108.7558882">
+    <ele>488.0</ele>
+    <name>115 瘦岭</name>
+    <desc>高德 B0AF2000N2。地表模型约 488 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000N2" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.3953817" lon="108.9705996">
+    <ele>150.0</ele>
+    <name>116 岭头洋</name>
+    <desc>高德 B0AF20014T。地表模型约 150 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF20014T" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.5348167" lon="108.7672344">
+    <ele>112.0</ele>
+    <name>117 金鸡岭</name>
+    <desc>高德 B0AF2000XM。地表模型约 112 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000XM" />
+    <sym>Waypoint</sym>
+  </wpt>
+  <wpt lat="18.7004898" lon="108.7063104">
+    <ele>169.0</ele>
+    <name>118 马鞍岭</name>
+    <desc>高德 B0AF2000MM。地表模型约 169 米，非实测峰高。</desc>
+    <link href="https://uri.amap.com/poidetail?poiid=B0AF2000MM" />
+    <sym>Waypoint</sym>
+  </wpt>
+</gpx>
