@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111c20">
+<title>三亚鳌大线 · 三维轨迹</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="analysis.css">
+</head>
+<body>
+<main id="viewer" aria-label="三亚鳌大线三维轨迹地图">
+  <canvas id="world" tabindex="-1" aria-label="三维山地，单击定位，双击放大，左键拖动平移，Ctrl 加左键拖动旋转和调整俯仰角，滚轮缩放"></canvas>
+  <canvas id="overlay" aria-hidden="true"></canvas>
+  <div id="veil"></div>
+  <div id="localLabels" aria-label="高德地图周边地名"></div>
+  <div id="pins"></div>
+  <header id="intro">
+    <div class="kicker"><svg viewBox="0 0 48 24" width="42" height="22" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"><path d="M2 21 13 7l4 5 7-10 14 19H2Zm15-9-6 9m16-8-3 3-3-3m10-2 3-4 12 14h-4"/></svg><span class="originName">海南 · 三亚 · 崖州</span><i></i> 2026.12.19</div>
+    <h1>三亚鳌大线<small>鳌山步道 · 大小洞天 · 金顶</small></h1>
+    <div class="summary">
+      <div><small>两步路里程</small><b id="total"></b> km</div>
+      <div><small>累计爬升</small><b id="gain"></b> m</div>
+      <div><small>记录最高海拔</small><b id="high"></b> m</div>
+      <div class="trip-time" role="group" aria-label="两步路用时，按小时、分钟、秒显示">
+        <span><small>扣除暂停</small><b id="activeTime"></b></span>
+        <i aria-hidden="true">+</i>
+        <span><small>暂停时间</small><b id="pauseTime"></b></span>
+        <i aria-hidden="true">=</i>
+        <span><small>总耗时（含暂停）</small><b id="duration"></b></span>
+      </div>
+    </div>
+  </header>
+  <nav id="tools" aria-label="查看地图内容">
+    <button data-panel="stops" aria-label="环线路标"><i data-icon="route"></i><span>环线路标</span></button>
+    <button data-panel="gallery" aria-label="沿途影像"><i data-icon="camera"></i><span>沿途影像</span><em id="count"></em></button>
+    <button id="openAnalysis" title="环线分段与沿途记录" aria-label="分段复盘" aria-haspopup="dialog"><i data-icon="report"></i><span>分段复盘</span></button>
+    <button id="expand" title="全屏" aria-label="全屏"><i data-icon="fullscreen"></i></button>
+  </nav>
+  <div id="nav">
+    <div id="rotation">
+      <div id="turnPad" role="group" aria-label="旋转和倾斜地图，长按连续调整">
+        <button id="tiltUp" data-turn="up" title="向上倾斜，接近俯视 · 可长按" aria-label="向上倾斜"><i data-icon="chev"></i></button>
+        <button id="turnLeft" data-turn="left" title="逆时针旋转 · 可长按" aria-label="向左旋转"><i data-icon="left"></i></button>
+        <button id="north" title="拖动旋转 · 单击朝北" aria-label="指南针，拖动旋转，单击朝北"><span id="dial"><b>N</b><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1 22 27 12 21 2 27Z" fill="#faf7ec"/><path d="M12 1 15.9 11H8.1Z" fill="#9baba9"/><path d="M12 1 9 11H15Z" fill="#ffce68"/></svg></span></button>
+        <button id="turnRight" data-turn="right" title="顺时针旋转 · 可长按" aria-label="向右旋转"><i data-icon="right"></i></button>
+        <button id="tiltDown" data-turn="down" title="向下倾斜，接近平视 · 可长按" aria-label="向下倾斜"><i data-icon="chev"></i></button>
+      </div>
+      <div id="spinBar">
+        <button id="spin" title="围绕当前中心旋转一周" aria-label="自动环绕一周"><i data-icon="spin"></i><span>环绕</span></button>
+        <label title="环绕速度">
+          <select id="spinRate" aria-label="环绕速度">
+            <option value="0.5">0.5×</option><option value="1" selected>1×</option>
+            <option value="2">2×</option><option value="4">4×</option>
+          </select>
+          <i data-icon="chev"></i>
+        </label>
+        <div id="spinProgress" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="tower">
+      <button id="zoomIn" title="放大" aria-label="放大"><i data-icon="plus"></i></button>
+      <button id="zoomOut" title="缩小" aria-label="缩小"><i data-icon="minus"></i></button>
+      <button id="home" title="全程视野 (R)" aria-label="全程视野"><i data-icon="fit"></i></button>
+    </div>
+    <div class="tower">
+      <button data-panel="layers" title="图层与显示" aria-label="图层与显示"><i data-icon="layers"></i></button>
+      <button data-panel="info" title="轨迹详情与操作说明" aria-label="轨迹详情与操作说明"><i data-icon="info"></i></button>
+    </div>
+  </div>
+  <div id="nearby" hidden>
+    <div class="switch">
+      <button id="village">起终点</button>
+      <button id="forest">小月湾</button>
+      <button id="here">当前轨迹点</button>
+      <button id="clean" aria-pressed="false">隐藏轨迹</button>
+    </div>
+    <div class="near-state"><span id="nearStatus" role="status"></span><button id="retry" hidden>重试</button></div>
+  </div>
+  <div id="viewbar">
+    <div id="basemap" class="switch">
+      <button data-map="relief" class="active"><i data-icon="mountain"></i>地形</button>
+      <button data-map="satellite"><i data-icon="globe"></i>卫星</button>
+      <button data-map="contour"><i data-icon="contour"></i>等高线</button>
+      <button data-map="near" title="联网查看当前区域的高分辨率影像"><i data-icon="zoom"></i>在线近景</button>
+    </div>
+    <button id="around" data-panel="around" aria-label="高德周边，景点、村镇与交通" title="高德地图 · 离线景点、村镇与交通"><i data-icon="map"></i><span><b>高德</b>周边</span></button>
+    <div id="legend"><span></span>环线轨迹 <i class="key-arrow">›</i> 行进方向</div>
+    <div id="scalewrap"><b id="scale"></b><span id="credits"></span></div>
+  </div>
+  <footer id="player">
+    <div id="transport">
+      <div class="playrow"><button id="play" title="播放 / 暂停 (空格)" aria-label="播放轨迹"><i data-icon="play"></i></button>
+        <div class="readout"><div><strong id="mileage">0.00</strong><span id="ofTotal"></span></div><div id="when"></div></div>
+      </div>
+      <div class="options">
+        <label class="select"><i data-icon="eye"></i><select id="mode" aria-label="回放视角">
+          <option value="overview">全景视角</option><option value="drone">无人机跟随</option>
+          <option value="first">第一人称</option><option value="chase">第三人称</option>
+          <option value="orbit">跟随环绕</option><option value="free">自由视角</option>
+        </select><i data-icon="chev"></i></label>
+        <label class="select"><select id="rate" aria-label="回放倍速">
+          <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option>
+        </select><i data-icon="chev"></i></label>
+      </div>
+    </div>
+    <div id="profile">
+      <div class="plothead"><span><i data-icon="chart"></i>海拔剖面<small class="axisTitle">水平距离</small><button id="compare" aria-pressed="true" title="切换地形模型高度对照线">地形对照</button></span><div id="live"></div></div>
+      <div id="graph" role="slider" tabindex="0" aria-label="回放进度，左右键调整" aria-valuemin="0" aria-valuemax="100"><canvas id="plot"></canvas></div>
+    </div>
+  </footer>
+  <aside id="panel" hidden>
+    <div class="paneltop"><h2 id="ptitle"></h2><button id="close" aria-label="关闭"><i data-icon="x"></i></button></div>
+    <div id="body"></div>
+  </aside>
+  <div id="probe" role="status" hidden>
+    <div id="probePlace" hidden></div>
+    <div>地形海拔 <strong id="probeHeight"></strong></div>
+    <small id="probeCoords"></small>
+    <button id="clearProbe" aria-label="关闭地形信息"><i data-icon="x"></i></button>
+  </div>
+  <div id="tip" hidden></div>
+  <div id="toast" role="status" hidden></div>
+  <div id="loading">正在载入三亚南山地形…</div>
+  <dialog id="lightbox">
+    <button id="closeImage" aria-label="关闭影像"><i data-icon="x"></i></button>
+    <button id="prevImage" aria-label="上一项"><i data-icon="left"></i></button>
+    <figure><img id="fullImage" alt="沿途影像"><video id="clip" playsinline controls preload="none" hidden></video><figcaption id="caption"></figcaption></figure>
+    <button id="nextImage" aria-label="下一项"><i data-icon="right"></i></button>
+  </dialog>
+  <dialog id="analysis" aria-labelledby="analysisTitle">
+    <header class="reportTop">
+      <i data-icon="report"></i><h2 id="analysisTitle">三亚鳌大线 · 分段复盘</h2>
+      <button id="analysisFull" title="全屏阅读" aria-label="全屏阅读" aria-pressed="false"><i data-icon="fullscreen"></i></button>
+      <button id="analysisClose" title="关闭复盘" aria-label="关闭复盘"><i data-icon="x"></i></button>
+    </header>
+    <nav id="analysisNav" aria-label="分析目录"></nav>
+    <article id="analysisBody" aria-label="分段复盘正文" tabindex="0" autofocus></article>
+  </dialog>
+</main>
+<noscript>请启用浏览器的 JavaScript 后重新打开此文件。</noscript>
+<script src="vendor/three.min.js"></script>
+<script src="assets/track.js"></script>
+<script src="assets/terrain.js"></script>
+<script src="assets/satellite.js"></script>
+<script src="mountain.js"></script>
+<script src="nearby.js"></script>
+<script src="map-controls.js"></script>
+<script src="assets/places.js"></script>
+<script src="surroundings.js"></script>
+<script src="analysis.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
